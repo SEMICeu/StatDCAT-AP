@@ -21,10 +21,20 @@
 	var myeditors = [
 	
 	
-	
-	
 	    
 	    
+		
+		   {
+		    name: "Jakub Klímek",
+		      
+		      
+		    company: "CUIT",
+		      
+		      
+		    mailto: "jakub@cuit.cz"
+		      
+		    }
+		, 
 		
 		   {
 		    name: "Oscar Monville",
@@ -40,67 +50,42 @@
 		    name: "Anastasia Sofou",
 		      
 		      
-		    company: "EC External",
+		    company: "DIGIT-EXT",
 		      
-		      
-		    }
-		, 
-		
-		   {
-		    name: "Bert Van Nuffelen",
-		      
-		      
-		    company: "Digitaal Vlaanderen",
-		      
-		      
-		    mailto: "bert.vannuffelen@vlaanderen.be"
 		      
 		    }
 		
 		
              
         
-	
-	
-	
-		]
-
-	var myauthors = [
-	
-	
-	    
-	    
-		
-		   {
-		    name: "Jakub Klímek",
-		      
-		      
-		    company: "CUIT",
-		      
-		      
-		    mailto: "jakub@cuit.cz"
-		      
-		    }
-		
-		
-             
-        
-	
-	
 	
 	
 	
 		]
     
-    var myowners = [
+    var myformereditors = [
+        {
+            value: "Bert Van Nuffelen (Digital Vlaanderen)"
+        }
+		]
+    
+    var mychairs = [
+        {
+            value: "Jakub Klímek (CUIT)"
+        },
+        {
+            value: "Anastasia Sofou (DIGIT-EXT)"
+        }
+		]
+    var mystewards = [
         {
             value: "SEMIC",
             href: "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre",
         },
-        {
+	    { 
             value: "Eurostat",
-            href: "https://ec.europa.eu/eurostat",
-        },
+            href: "https://ec.europa.eu/eurostat"
+	    },
 		]
 
   function quickreference() {
@@ -113,18 +98,27 @@
     var respecConfig = {
       postProcess: [quickreference, setupTurtleHighlighting],
       edDraftURI: "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0/",
-      thisVersion: "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0/",
+      thisVersion: "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
       prevRecURI: "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre/solution/statdcat-application-profile-data-portals-europe/release/101",
       latestVersion: "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0/",
       specStatus: "base",
       maxTocLevel: 3,
-      publishDate: "2026-06-10",
+      publishDate: "2026-12-22",
       editors: myeditors,
-      authors: myauthors,
-      otherLinks: [{
-          key: "Owners:",
-          data: myowners
-        },{
+      otherLinks: [
+           {
+          key: "Stewardship:",
+          data: mystewards
+        },
+        {
+          key: "Chairs:",
+          data: mychairs
+        },
+        {
+          key: "Former editors:",
+          data: myformereditors
+        },
+{
           key: "Links",
           data: [
             {
@@ -132,7 +126,26 @@
               href: "../../s1n/drafts/3.0.0/"
             }
           ]
-      }],
+      }
+        
+        ,
+        { key: " Previous version:",
+          data: [
+            { value: "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre/solution/statdcat-application-profile-data-portals-europe/release/101",
+              href: "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre/solution/statdcat-application-profile-data-portals-europe/release/101"
+            }
+          ]
+        }
+        
+        ,
+        { key: " This version:",
+          data: [
+            { value: "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
+              href: "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0"
+            }
+          ]
+        }
+      ],
       github: "SEMICeu/StatDCAT-AP",
       shortName: "StatDCAT-AP 3.0.0",
       xref: "web-platform",
@@ -174,10 +187,10 @@
           "title":"EU Vocabularies. Metadata Registry (MDR).",
           "publisher":"Publications Office of the European Union"
         },
-        "SDMX":{
+        "SDMx":{
           "href":"https://sdmx.org/",
-          "title":"Statistical Data and Metadata eXchange (SDMX)",
-          "publisher":"SDMX"
+          "title":"Statistical Data and Metadata eXchange (SDMx)",
+          "publisher":"SDMx"
         },
         "INTEROPERABLE-EUROPE":{
           "href":"https://interoperable-europe.ec.europa.eu/interoperable-europe",
@@ -324,7 +337,7 @@
 
 <section id="abstract">
     <h2>Abstract</h2>
-StatDCAT-AP is an extension of the DCAT application profile for data portals in Europe ([[[DCAT-AP-3]]]) for data portals in Europe (DCAT-AP) designed to support to exchange of statistical information between data portals in Europe. The specification of the StatDCAT-AP is a joint initiative of Eurostat and the European Commission’s <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
+StatDCAT-AP is an extension of the DCAT application profile for data portals in Europe ([[[DCAT-AP-3]]]), designed to support the exchange of statistical information between data portals in Europe. The specification of the StatDCAT-AP is a joint initiative of Eurostat and the European Commission’s <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
 </section>
 
 
@@ -334,11 +347,11 @@ StatDCAT-AP is an extension of the DCAT application profile for data portals in 
     </h2>
     
   <p>
-    This document contains version 3.0.0 of the specification for StatDCAT-AP, an extension of the DCAT application profile for data portals in Europe [[DCAT-AP-3]] for describing statistical datasets, dataset series, and services.
+    This document contains version 3.0.0 of the specification for StatDCAT-AP, an extension of the DCAT application profile for data portals in Europe [[DCAT-AP-3]] for describing statistical datasets, dataset series, and data services.
 </p>
 
 <p>
-    Its purpose is to give producers and maintainers of statistical data and metadata using other standards, such as SDMX, the possibility to achieve more visibility by providing an <em>additional</em> implementation through harmonised RDF syntaxes used in the Open Data community. Conversion rules to RDF would allow Member States to maintain their collections of SDMX-relevant datasets, while at the same time publishing their metadata collections on [[DCAT-AP-3]]-conformant data portals. A conversion to an RDF representation allows additional metadata elements to be displayed on general-purposed open data portals, provided that such data portals are capable of displaying additional elements. Additionally, data portals may be capable of providing machine-to-machine interfaces where additional metadata could be provided.
+    StatDCAT-AP gives producers of statistical data and metadata that use other standards, such as SDMx, a way to make their datasets more visible, by publishing their metadata in the harmonised RDF syntax used by the open data community. With conversion rules to RDF, statistical organisations can keep their collections of SDMx datasets and, at the same time, publish their metadata on [[DCAT-AP-3]]-conformant data portals. The RDF representation also allows general-purpose open data portals to display additional statistical metadata, where they can display additional elements, and to offer it through machine-to-machine interfaces.
 </p>
 
 <section id="context">
@@ -357,19 +370,19 @@ StatDCAT-AP is an extension of the DCAT application profile for data portals in 
     </p>
 
     <p>
-        With this regard, the wide range of (open) data portals developed by European public administrations is the result of this mission. These Web-based interfaces allow access to data by providing users means to explore a catalogue of datasets. To facilitate the sharing, discovery and re-use of the data beyond the (open) data portal, common agreements for the exchange of catalogues of datasets are needed. These interoperability agreements enable to connect (open) data catalogues into a pan-european catalogue of datasets.
+        With this regard, the wide range of (open) data portals developed by European public administrations is the result of this mission. These Web-based interfaces allow access to data by providing users means to explore a catalogue of datasets. To facilitate the sharing, discovery and re-use of the data beyond the (open) data portal, common agreements for the exchange of catalogues of datasets are needed. These interoperability agreements enable to connect (open) data catalogues into a pan-European catalogue of datasets.
     </p>
 
     <p>
-        The DCAT application profile specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for describing statistical data.
+        DCAT-AP specifies these generic agreements for data portals operated by public administrations in Europe. StatDCAT-AP extends DCAT-AP with additional requirements for describing statistical data.
     </p>
 
     <p>
-        The current document is the result of the major semantic change release process described in the Change and Release Management Policy for DCAT-AP [[DCAT-AP-CRMP]] and was built starting from StatDCAT-AP version 1.0.1 [[StatDCAT-AP-20190528]], with the purpose of aligning it with DCAT-AP version 3.x.x [[DCAT-AP-3]] and with the latest development in statistical metadata standards such as SDMX [[SDMX]].
+        This version follows the major semantic change release process described in the Change and Release Management Policy for DCAT-AP [[DCAT-AP-CRMP]]. It was built from StatDCAT-AP version 1.0.1 [[StatDCAT-AP-20190528]], to align it with DCAT-AP 3.0.1 [[DCAT-AP-3]] and with recent developments in statistical metadata standards, in particular <a href="https://sdmx.org/">SDMx</a>.
     </p>
 
     <p>
-        This work has been carried out in the context of the European Commission’s <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
+        This work was carried out in the context of the European Commission's <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
     </p>
 
 </section>
@@ -377,16 +390,16 @@ StatDCAT-AP is an extension of the DCAT application profile for data portals in 
 <section id="background">
     <h3>Background</h3>
     <p>
-        Collecting, compiling, analysing and publishing statistical data is a long-standing method to support decision making. Statistical data is available via high-end quality data publishing platforms as well as in the form of ad hoc created tabular data. It should be noted that the statistical data domain was one of the first data domains that provided open and transparent access to its data.
+        Collecting, compiling, analysing and publishing statistical data has long supported decision-making. Statistical data are published through dedicated dissemination platforms and also as ad hoc tables. The statistical domain was among the first data domains to provide open access to its data.
     </p>
     <p>
-        This value has been recognised: statistical information has been identified as “high-value dataset” in the G8 Open Data Charter [[G8ODC]] and in its EU implementation [[EU-G8ODC]]. This statement was confirmed in the Commission’s notice 2014/C 240/01 [[CN-GUIDELINES]], elaborating the results of the online consultation launched by the Commission in August 2013 on the revision to the PSI (Public Sector Information) Directive [[PSI]]. According to the feedback received, statistical data was identified as one of the thematic dataset categories among those “in highest demand from re-users across the EU”.
+       
+    </p> The value of statistical data for reuse has long been recognised. The G8 Open Data Charter [[G8ODC]] and its EU implementation [[EU-G8ODC]] identified statistics as high-value data. Commission Notice 2014/C 240/01 [[CN-GUIDELINES]] identified statistics as one of the categories most in demand among reusers. Today, statistics is one of the six thematic categories of high-value datasets defined in Commission Implementing Regulation (EU) 2023/138 [[HVD]], under the Open Data Directive [[OPENDATA-DIR]].
+    <p>
+        Open data portals have been set up across Europe by EU Member States. At European level, data.europa.eu [[DEU]], managed by the Publications Office of the European Union, has been the single access point for European open data since 2021, when it replaced the European Data Portal and the EU Open Data Portal. Statistical datasets are relevant to most thematic areas covered by these portals, so references to them should be clearly visible.
     </p>
     <p>
-        At the same time, Open Data Portals (ODPs) are being established throughout Europe by EU Member States. On the European level, the European Data Portal (EDP) [[EDP]] became operational in November 2015. Statistical data is of great interest for all the data categories in such open data portals and therefore it is beneficial for references to statistical datasets to be prominently visible in such data portals.
-    </p>
-    <p>
-        Open data portals bring together metadata and descriptions of datasets that are hosted by data providers. The portals harvest the metadata that is publicly exposed by providers from their content management systems in a standard exchange format. This standard metadata exchange format is known as the DCAT (Data Catalog Vocabulary) application profile for data portals in Europe (DCAT-AP) [[DCAT-AP]], developed under the aegis of the European Commission’s Interoperable Europe Programme [[INTEROPERABLE-EUROPE]].
+        Open data portals bring together descriptions of datasets hosted by data providers. They harvest the metadata that providers expose in a standard exchange format: the DCAT Application Profile for data portals in Europe (DCAT-AP) [[DCAT-AP]], developed under the European Commission's Interoperable Europe initiative [[INTEROPERABLE-EUROPE]].
     </p>
 </p>
 </section>
@@ -395,32 +408,28 @@ StatDCAT-AP is an extension of the DCAT application profile for data portals in 
 
 <h3>Scope of the application profile</h3>
 
-<p>The objective of this work is to produce an updated release of StatDCAT-AP based on requests for change coming from real-world implementations of the specification and an alignment with [[DCAT-AP-3]] and [[SDMX]].</p> 
+<p>The objective of this work is to produce an updated release of StatDCAT-AP as an extension of [[DCAT-AP-3]] for statistical datasets, based on change requests from real-world implementations and aligned with [[DCAT-AP-3]] and SDMx version 3.x[[SDMx]].</p> 
 
-<p>As [[[DCAT-AP-3]]], the application profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 and 2024 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
+<p>Like [[[DCAT-AP-3]]], this application profile is based on the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT was originally developed by the W3C Government Linked Data Working Group [[GLD]] and was significantly revised in 2020 and 2024 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
 </p> 
 
-<p>The objective of this work is to produce an extension of [[DCAT-AP-3]] for statistical datasets.
-</p>
-
-<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the application profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
+<p>This specification does not cover implementation issues, such as mechanisms for exchanging data or the expected behaviour of systems implementing the application profile, other than what is defined in section 4 [[[#conformance]]].
 
 </p>
 
-<p>The application profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this application profile.
+<p>The application profile is intended to facilitate data exchange. The classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to use specific technical environments. The only requirement is that systems can export and import RDF data that conforms to this application profile.
 </p> 
 
-<p>As mentioned in the context, the prime objective of the application profile is to enhance data findability and promote reusability. 
-To achieve this goal, datasets should be coherently documented. 
-To enable this, the application profile considers several essential aspects, including among others:
+<p>The main objective of the application profile is to improve the findability and reusability of statistical data. 
+This requires datasets to be documented consistently. 
+The application profile therefore addresses, among other aspects:
 <ul>
-    <li>Understanding the data or service structure, and how to get access to the data</li>
-    <li>Information on scope or purpose of the data</li>
+    <li>The structure of the data or service, and how to access the data</li>
+    <li>The scope or purpose of the data</li>
     <li>Legal information</li>
-    <li>Knowledge on data publishers, and any other agents involved</li>
-    <li>Knowledge of data availability and change policies</li>
+    <li>The data publishers and any other agents involved</li>
+    <li>Data availability and change policies</li>
 </ul>
-These are addressed with the aim to facilitate effective data reuse, allowing users to locate, understand and utilise the available data resources more efficiently.
 </p>
 
 </section>
@@ -467,12 +476,12 @@ The following webinars have been held for the creation of this release
     <h2>Status</h2>
         <p>
 <!-- readd when SEMIC has a codelist about it process 
-	This application profile has the status <a href="https://www.w3.org/2021/Process-20211102/#RecsWD">Working Draft</a> published at 2026-06-10.
+	This application profile has the status <a href="https://www.w3.org/2021/Process-20211102/#RecsWD">Working Draft</a> published at 2026-12-22.
 -->
-	This application profile has the status Working Draft published at 2026-06-10.
+	This application profile has the status Working Draft published at 2026-12-22.
         </p>
         <p>
-            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="CHANGELOG">Changelog</a>.
+            Information about the process and the decisions involved in the creation of this specification are available in the <a href="CHANGELOG">Changelog</a>.
         </p>
 </section>
 
@@ -501,9 +510,15 @@ The following webinars have been held for the creation of this release
 
   <section id="conformance"> 
 
-    <h2>Conformance Statement</h2>
+    <h2> Conformance </h2>
+    <p> 
+    As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative. Everything else in this specification is normative.
+    The key words MAY, MUST, NOT RECOMMENDED, RECOMMENDED, SHOULD, and SHOULD NOT in this document are to be interpreted as described in BCP 14 [[RFC2119]] [[RFC8174]] when, and only when, they appear in all capitals, as shown here.
+    </p>
 
-    <h3>Provider requirements</h3>
+    <h3>Conformance Statement</h3>
+
+    <h4>Provider requirements</h4>
     <p>
         In order to conform to this application profile, an application that provides metadata MUST:        
     </p>
@@ -526,6 +541,12 @@ The following webinars have been held for the creation of this release
         <li>
              Provide descriptions of all organisations involved in the descriptions of Catalogue and Datasets, including at least the mandatory properties for the class <a href="#Agent">Agent</a>.
         </li>
+        <li>
+            Provide descriptions of Dataflows, if any, including at least the mandatory properties specified for the class <a href="#Dataflow">Dataflow</a>.
+        </li>
+        <li>
+            Provide descriptions of Dataset Series, if any, including at least the mandatory properties specified for the class <a href="#DatasetSeries">Dataset Series</a>.
+        </li>
         <li> 
             Apply the publication requirements for the controlled vocabularies as mentioned in section [[[#controlled-vocs]]].
         </li>
@@ -535,7 +556,7 @@ The following webinars have been held for the creation of this release
         In addition to the mandatory properties, any of the recommended and optional properties defined in section [[[#quick-reference]]] MAY be provided.
     </p>
 
-    <h3>Receiver requirements</h3>
+    <h4>Receiver requirements</h4>
 
     <p>
         In order to conform to this application profile, an application that receives metadata MUST be able to:
@@ -567,17 +588,12 @@ The following webinars have been held for the creation of this release
 
   <dt>Catalogue</dt>
   <dd>
-    A curated collection of metadata about datasets.
+    A curated collection of metadata about resources, such as datasets and data services [[vocab-dcat-3-20240822]].
   </dd>
 
-  <dt>Catalogue record</dt>
+  <dt>Catalogue Record</dt>
   <dd>
-    A set of statements about the description of a dataset in the catalogue, e.g. providing information about when a dataset was entered in the catalogue or when its description was modified.
-  </dd>
-
-  <dt>Data Cube Vocabulary</dt>
-  <dd>
-    A W3C Recommendation [[vocab-data-cube-20140116]] that specifies an RDF vocabulary designed to facilitate publication of multi-dimensional data, such as statistics, on the Web in such a way that it can be linked to related datasets and concepts.
+    A metadata record in a catalogue, primarily concerning the registration information of a dataset or data service, such as who added it to the catalogue and when [[vocab-dcat-3-20240822]].
   </dd>
 
   <dt>Data Portal</dt>
@@ -585,9 +601,29 @@ The following webinars have been held for the creation of this release
     A Web-based system that contains a data catalogue with descriptions of datasets and provides services enabling discovery and re-use of the datasets.
   </dd>
 
+  <dt>Data Service</dt>
+  <dd>
+    A collection of operations that provides access to one or more datasets or data processing functions [[vocab-dcat-3-20240822]].
+  </dd>
+
+  <dt>Data structure definition</dt>
+  <dd>
+    A set of structural metadata associated with a dataset, which includes information about how concepts are associated with the measures, dimensions and attributes of a data cube, along with information about the representation of data and related descriptive metadata.
+  </dd>
+
+  <dt>Dataflow</dt>
+  <dd>
+    An abstract concept of the Data Sets, i.e. a structure without any data.
+  </dd>
+
   <dt>Dataset</dt>
   <dd>
-    A collection of data, published or curated by a single source, and available for access or download in one or more formats.
+    A collection of data, published or curated by a single agent, and available for access or download in one or more representations [[vocab-dcat-3-20240822]].
+  </dd>
+
+  <dt>Dataset series</dt>
+  <dd>
+    A dataset that represents a collection of datasets that are published separately, but share some characteristics that group them [[vocab-dcat-3-20240822]].
   </dd>
 
   <dt>DCAT – Data Catalog Vocabulary</dt>
@@ -597,7 +633,7 @@ The following webinars have been held for the creation of this release
 
   <dt>Distribution</dt>
   <dd>
-    A specific available form of a dataset. If a dataset is published in multiple formats (e.g. Excel, CSV, Data Cube) these are described as separate distributions.
+    A specific representation of a dataset [[vocab-dcat-3-20240822]]. If a dataset is published in several formats (e.g. CSV, SDMx-ML, RDF Data Cube), each is described as a separate distribution.
   </dd>
 
   <dt>Data Structure Definition</dt>
@@ -605,9 +641,9 @@ The following webinars have been held for the creation of this release
     Set of structural metadata associated to a dataset, which includes information about how concepts are associated with the measures, dimensions, and attributes of a data cube, along with information about the representation of data and related descriptive metadata.
   </dd>
 
-  <dt>EU Vocabularies – Metadata Registry</dt>
+  <dt>EU Vocabularies</dt>
   <dd>
-    The EU Vocabularies mini-site (often referred to as “Metadata Registry”) [[EUV]] maintains definition data (metadata elements, named authority lists, schemes, etc.) used by the different European Institutions involved in the legal decision-making process gathered in the Interinstitutional Metadata Maintenance Committee (IMMC). EU Vocabularies is hosted and managed by the Publications Office of the EU.
+    The website of the Publications Office of the European Union [[EUV]] that maintains and disseminates controlled vocabularies, such as authority tables, thesauri and classification schemes, including those used by the Interinstitutional Metadata Maintenance Committee (IMMC) and the controlled vocabularies recommended in DCAT-AP. It was formerly known as the Metadata Registry (MDR).
   </dd>
 
   <dt>Metadata Structure Definition</dt>
@@ -615,19 +651,24 @@ The following webinars have been held for the creation of this release
     Specification of the allowed content of a metadata set in terms of attributes for which content is to be provided and to which type of object the metadata pertain.
   </dd>
 
+  <dt>RDF Data Cube Vocabulary (QB)</dt>
+  <dd>
+    A W3C Recommendation [[vocab-data-cube-20140116]] that specifies an RDF vocabulary for publishing multi-dimensional data, such as statistics, on the Web and linking it to related datasets and concepts.
+  </dd>
+
   <dt>Reference metadata</dt>
   <dd>
     Metadata describing the contents and the quality of the statistical data.
   </dd>
 
-  <dt>SDMX</dt>
+  <dt>SDMx</dt>
   <dd>
-    International Standard (ISO 17369:2013) [[SDMX]] that provides an integrated approach to facilitating Statistical Data and Metadata Exchange (SDMX), enabling interoperable implementations within and between systems concerned with the exchange, reporting and dissemination of statistical data and related metadata.
+    The standard for Statistical Data and Metadata (formerly Statistical Data and Metadata eXchange, SDMx) [[SDMx]], published by ISO as ISO 17369. It provides an information model, data and metadata formats and web services specifications for the exchange, reporting and dissemination of statistical data and related metadata.
   </dd>
 
-  <dt>SDMX cross-domain concepts</dt>
+  <dt>SDMx cross-domain concepts</dt>
   <dd>
-    Set of standard concepts, covering structural and reference metadata, which should be used in several statistical domains wherever possible to enhance possibilities of the exchange of data and metadata between organisations.
+    A set of standard concepts, covering structural and reference metadata, which should be used in several statistical domains wherever possible to improve the exchange of data and metadata between organisations.
   </dd>
 
   <dt>Structural metadata</dt>
@@ -637,12 +678,12 @@ The following webinars have been held for the creation of this release
 
   <dt>URI – Uniform Resource Identifier</dt>
   <dd>
-    An Internet Engineering Task Force (IETF) Request for Comments (RFC)  [[rfc3986]] specifying a compact sequence of characters that identifies an abstract or physical resource. URIs on the Web are a subset of URLs and are often called HTTP URIs.
+    A compact sequence of characters that identifies an abstract or physical resource [[rfc3986]]. HTTP URIs, used on the Web, both identify a resource and provide a means of locating it.
   </dd>
 
   <dt>URL – Uniform Resource Locator</dt>
   <dd>
-    An IETF Request for Comments (RFC) [[rfc1738]] specifying the syntax and semantics of formalized information for location and access of resources via the Internet.
+    A URI that, in addition to identifying a resource, provides a means of locating it, for example its network location [[rfc3986]].
   </dd>
 </dl>
 
@@ -672,8 +713,8 @@ The following webinars have been held for the creation of this release
             <tr><td><code>rdfs</code></td><td><code>http://www.w3.org/2000/01/rdf-schema#</code></td></tr>
             <tr><td><code>sdmx-attribute</code></td><td><code>http://purl.org/linked-data/sdmx/2009/attribute#</code></td></tr>
             <tr><td><code>skos</code></td><td><code>http://www.w3.org/2004/02/skos/core#</code></td></tr>
-            <tr><td><code>statdcatap</code></td><td><code>http://data.europa.eu/s1n/</code></td></tr>
             <tr><td><code>spdx</code></td><td><code>http://spdx.org/rdf/terms#</code></td></tr>
+            <tr><td><code>statdcatap</code></td><td><code>http://data.europa.eu/s1n/</code></td></tr>
             <tr><td><code>time</code></td><td><code>http://www.w3.org/2006/time#</code></td></tr>
             <tr><td><code>vcard</code></td><td><code>http://www.w3.org/2006/vcard/ns#</code></td></tr>
             <tr><td><code>xsd</code></td><td><code>http://www.w3.org/2001/XMLSchema#</code></td></tr>
@@ -697,55 +738,46 @@ The following webinars have been held for the creation of this release
         </p>
     </section>
 
-    <section id="SDMX">
-    <h3>SDMX</h3>
+    <section id="SDMx">
+    <h3>SDMx</h3>
 
         <p>
-            <a href="https://sdmx.org/">SDMX</a> (Statistical Data and Metadata eXchange) [[SDMX]] is an international standard and initiative that aims to standardise and modernise the mechanisms for exchanging statistical data and metadata between international organisations and their member countries.
+            <a href="https://sdmx.org/">SDMx</a>[[SDMX]], the standard for Statistical Data and Metadata (formerly SDMx, Statistical Data and Metadata eXchange: re-branded in 2026) is sponsored by eight international organisations: the Bank for International Settlements (BIS), the European Central Bank (ECB), Eurostat, the International Labour Organization (ILO), the International Monetary Fund (IMF), the Organisation for Economic Co-operation and Development (OECD), the United Nations (UN), and the World Bank.
+            It is endorsed by the UN Statistical Commission and published by International Organization for Standardization (ISO) as ISO 17369.
+        </p>
+        <p>
+            SDMx (https://sdmx.org) was originally developed to reduce the reporting burden on organisations reporting statistics to international organisations. It is now also used by statistical agencies for the production and dissemination of official statistics. The <a href="https://sdmx.org/wp-content/uploads/SDMX-Business-Case.F.pdf">business case for SDMx</a> provides further details.
         </p>
 
         <p>
-            SDMX is jointly sponsored by seven international organisations: the Bank for International Settlements (BIS), the European Central Bank (ECB), Eurostat (the Statistical Office of the European Union), the International Monetary Fund (IMF), the Organisation for Economic Co-operation and Development (OECD), the United Nations Statistics Division (UNSD), and the World Bank.
-            These organisations play a central role at global and regional levels in the production and dissemination of official statistics across a wide range of domains, including economic, financial, social, and environmental statistics.
+            SDMx provides:
         </p>
-
-        <p>
-            Formalised as ISO 17369, SDMX provides a comprehensive framework covering:
-        </p>
-
         <ul>
-            <li>an information model for structuring statistical data and metadata;</li>
-            <li>technical formats for data exchange (e.g. SDMX-ML, SDMX-JSON); and</li>
-            <li>web service guidelines for data access and dissemination.</li>
+            <li>an information model for structuring statistical data, structural metadata, and reference metadata;</li>
+            <li>technical formats for data and metadata exchange (e.g. SDMx-ML, SDMx-JSON, SDMx-CSV);</li>
+            <li>a web services (REST API) specification for data and metadata access and dissemination;</li>
+            <li> content-oriented guidelines (cross-domain concepts, code lists, statistical subject-matter domains).</li>
         </ul>
 
-        <figure id="SDMX-main-components">
-            <a href="html/related-work/SDMX-main-components.svg" target="_blank">
-                <img src="html/related-work/SDMX-main-components.svg"/>
-            </a>
-            <figcaption>
-            SDMX Main Components
-            </figcaption>
-        </figure>
-
-        <p>
-            In the context of StatDCAT-AP, SDMX and StatDCAT-AP are complementary specifications.
-            SDMX supports machine-to-machine data exchange and structural metadata definition.
-            StatDCAT-AP provides a framework for describing, publishing, and discovering statistical datasets in RDF-based data catalogues on the Web.
+        <p> A high-level overview of the SDMx information model is given in Section 1 of the SDMx 3.1 technical standards <a href="https://sdmx.org/wp-content/uploads/SDMx_3-1-0_SECTION_1_FINAL.pdf"> (Framework for SDMx Technical Standards, Figure 1)</a>. 
+       
         </p>
 
-        <figure id="SDMX-information-model-schematic-view">
+        <p>
+        Figure 2 below shows a simplified schematic view of its main structural components. 
+        </p>
+
+        <figure id="SDMx-information-model-schematic-view">
             <a href="html/related-work/SDMX-information-model-schematic-view.svg" target="_blank">
                 <img src="html/related-work/SDMX-information-model-schematic-view.svg"/>
             </a>
             <figcaption>
-            SDMX Information Model: Schematic View
+            SDMx Information Model: Schematic View
             </figcaption>
         </figure>
 
         <p>
-            A high-level overview of the SDMX information model is presented in Figure 1.
-            Figure 2 illustrates a simplified schematic view of its main structural components.
+            SDMx and StatDCAT-AP are complementary. SDMx supports machine-to-machine exchange of statistical data and metadata, and the definition of structural metadata. StatDCAT-AP provides a framework for describing, publishing and discovering statistical datasets in RDF-based data catalogues on the Web. StatDCAT-AP does not replicate SDMx structures. It links to them: a StatDCAT Dataset or Dataflow can refer to its SDMx data structure definition, and a StatDCAT Distribution can be published in an SDMx format.
         </p>
     </section>
 
@@ -753,35 +785,35 @@ The following webinars have been held for the creation of this release
     <h3>SIMS</h3>
 
         <p>
-            The <a href="https://cros.ec.europa.eu/book-page/sims">Single Integrated Metadata Structure</a> (SIMS) is the reference framework within the European Statistical System (ESS) for describing statistical metadata.
-            It provides a unified and harmonised set of concepts covering both reference metadata and quality information for statistical datasets.
+            The <a href="https://cros.ec.europa.eu/book-page/sims">The Single Integrated Metadata Structure</a> (SIMS) is the inventory and conceptual framework for all quality and reference metadata concepts in the European Statistical System (ESS). 
+            It was endorsed by the European Statistical System Committee (ESSC) and is coordinated and maintained by Eurostat. 
+            Commission Recommendation (EU) 2023/397 of 17 February 2023 on reference metadata and quality reports for the European Statistical System invites Member States to apply the concepts listed in the latest version of SIMS when compiling and exchanging reference metadata and quality reports. 
+            This Recommendation replaces Commission Recommendation 2009/498/EC on reference metadata for the ESS.   
         </p>
 
         <p>
-            SIMS integrates and consolidates two earlier structures that were previously maintained separately within the ESS:
+            SIMS integrates two reporting structures that were first developed separately in the ESS and are now maintained as subsets of SIMS:
         </p>
 
         <ul>
-            <li>the Euro SDMX Metadata Structure (ESMS), which focuses on reference metadata — covering aspects such as statistical concepts, methodology, data sources, and dissemination policies. It was introduced through an ESS Recommendation in 2009 and is formally defined using an SDMX Metadata Structure Definition (MSD). ESMS remains in use, particularly in legacy implementations across Member States.</li>
-            <li>the ESS Standard Quality Report Structure (ESQRS), which focuses on quality metadata — including dimensions such as relevance, accuracy, timeliness, coherence, and comparability. ESQRS is used for the production of structured quality reports within the ESS, providing a standardised basis for quality assessments submitted to Eurostat.</li>
+            <li>the Euro SDMx Metadata Structure (ESMS), which covers the reference metadata needed by users to interpret the data such as statistical presentation, unit of measure, release policy, accessibility and statistical processing. Eurostat uses ESMS for the reference metadata of the datasets it disseminates.</li>
+            <li>the ESS Standard for Quality Reports Structure (ESQRS), which covers detailed quality information such as relevance, accuracy and reliability, timeliness and punctuality, coherence, and comparability. ESQRS is mainly used for quality reports transmitted to Eurostat.</li>
         </ul>
 
         <p>
-            By combining these two perspectives into a single, coherent model, SIMS reduces duplication.
-            It ensures consistency in metadata reporting across statistical domains and organisations within the ESS.
+            By defining these concepts once, in a single structure, SIMS reduces duplication and ensures consistency of metadata reporting across statistical domains and organisations in the ESS.
         </p>
 
         <p>
-            The 19 high-level concepts defined in SIMS are derived from the SDMX cross-domain concepts, as published in the SDMX Glossary.
-            This alignment ensures compatibility with the broader international statistical data and metadata exchange ecosystem.
+            SIMS defines 19 high-level concepts, each with sub-concepts. When the SDMx Metadata Structure Definitions (MSDs) for SIMS, ESMS and ESQRS were created, their concepts were linked, where possible, to the SMDx cross-domain concepts, published in the SDMx Glossary.
+            SIMS-based reports are exchanged and disseminated in SDMx-ML together with their MSD, and as HTML.
         </p>
 
         <p>
-            In the context of StatDCAT-AP, SIMS provides a comprehensive conceptual basis for describing statistical datasets.
-            It encompasses both reference and quality metadata dimensions.
-            StatDCAT-AP does not directly replicate these metadata structures.
-            It provides a framework for documenting and linking them within RDF-based data catalogues.
-            This supports improved interoperability, discoverability, and reuse of statistical metadata on the Web.
+            In the context of StatDCAT-AP, SIMS provides the conceptual basis for documenting statistical datasets with reference and quality metadata.
+            StatDCAT-AP does not replicate SIMS structures.
+            It provides properties to link a Dataset or Dataflow to its reference metadata and quality reports, which are expected to follow SIMS or its derived structures (ESMS, ESQRS).
+            This supports the discoverability and reuse of statistical metadata on the Web.
         </p>
     </section>
 
@@ -789,53 +821,49 @@ The following webinars have been held for the creation of this release
     <h3>DDI-CDI</h3>
 
         <p>
-            <a href="https://ddialliance.org/ddi-cdi">DDI-CDI</a>, which stands for Data Documentation Initiative - Cross-Domain Integration, is an initiative of the DDI Alliance.
-            It aims at standardising the description of data and metadata to facilitate their integration across domain and institutional boundaries.
-            Although the DDI Alliance has historically focused on the Social, Behavioural, and Economic sciences, DDI-CDI is designed to be domain-neutral.
-            It serves any scientific or policy domain.
-            Version 1.0 was released in January 2025.
+            DDI (Data Documentation Initiative) is a family of standards for describing research data in the social, demographic, economic and health sciences. 
+            It is maintained by the <a href="https://ddialliance.org">DDI Alliance</a>, an international membership organisation. The three main specifications are:
+        </p>
+        <ul>
+            <li> <a href="https://ddialliance.org/ddi-codebook">DDI-Codebook</a>, for documenting a single dataset:<li/>
+            <li> <a href="https://ddialliance.org/ddi-lifecycle">DDI-Lifecycle</a>, for documenting the whole data lifecycle, with reusable concepts, questions, variables and classifications:
+            <li> <a href="https://ddialliance.org/ddi-cdi">DDI-CDI</a>, a domain-neutral specification for describing data structures, semantics and provenance, to support data integration across domains.
+        </ul>
+
+        <p>
+            The elements shared by all DDI products are defined in the <a href="https://ddialliance.org/ddi-common-core">DDI Common Core</a>, which is the basis of ISO/PAS 25955:2026. DDI-CDI is model-based, with an XML Schema and an RDF vocabulary.
         </p>
 
         <p>
-            DDI-CDI provides a uniform approach to describing a wide range of data formats.
-            These include Wide, Long, Multi-Dimensional, and Key-Value data.
-            Beyond data structures, it describes variables and their conceptual basis through the variable cascade.
-            This makes data semantics machine-actionable.
-            It also covers provenance and process flows across the data production lifecycle.
-            The specification is model-driven.
-            It is grounded in the Generic Statistical Information Model (GSIM).
-            It produces both XML Schema and OWL/RDF representations.
-            It is designed to interoperate with established standards including DCAT, SDMX, the W3C Data Cube Vocabulary, and PROV-O.
-            It is incorporated into the Integration Profile of the <a href="https://cross-domain-interoperability-framework.github.io/cdifbook/introduction.html#">Cross-Domain Interoperability Framework</a> (CDIF).
+             DDI and StatDCAT-AP are complementary. StatDCAT-AP describes statistical datasets at catalogue level, for discovery. DDI, in particular DDI-CDI, describes the internal structure of data, variables and processes, and can be used to populate StatDCAT-AP descriptions (for example dimensions, attributes, measures and provenance). 
+             DDI-CDI is also used in the <a href="#Cross-Domain Interoperability Framework (CDIF)">Cross-Domain Interoperability Framework (CDIF)</a>.
         </p>
 
-        <p>
-            DDI-CDI and StatDCAT-AP operate at complementary levels.
-            StatDCAT-AP addresses dataset-level discovery metadata on open data portals.
-            DDI-CDI operates at the variable level.
-            It describes the internal structure of data and how it was produced.
-            DDI-CDI metadata can directly inform StatDCAT-AP descriptions.
-            Variable-level information such as dimensions, attributes, and measures can be exposed as StatDCAT-AP properties.
-            Process descriptions can be used to populate provenance properties.
-            StatDCAT-AP does not replace DDI-CDI.
-            It provides an additional harmonised RDF representation at the catalogue level.
-            This enables producers to publish discovery metadata on DCAT-AP-conformant portals without abandoning their existing documentation infrastructure.
-        </p>
     </section>
 
     <section id="data-cube-vocabulary">
     <h3>The Data Cube Vocabulary</h3>
         <p>
-            The Data Cube Vocabulary is an RDF vocabulary for representing multi-dimensional "data cubes" in RDF.
+            The <a href="https://www.w3.org/TR/vocab-data-cube/">RDF Data Cube Vocabulary (QB)</a> is a W3C Recommendation published in January 2014. It defines how to use RDF to publish multi-dimensional data, such as statistics, on the Web and link it to related datasets and concepts.
         </p>
         <p>
-            The Data Cube Vocabulary [[vocab-data-cube-20140116]] is organised around the concept of the <code>qb:DataSet</code>, which is defined as a collection of statistical data that corresponds to a defined structure. The concept of a Dataset in DCAT (and DCAT-AP and StatDCAT-AP) is more generally defined as a collection of data. So, the main distinction is that DCAT is concerned with the overall characteristics of a dataset, while the Data Cube Vocabulary is concerned with the structure of the data itself. The specification of the Data Cube Vocabulary mentions the use of Dublin Core and DCAT terms to describe the overall characteristics of Data Cube datasets.
+            QB is organised around the class <code>qb:DataSet</code>, defined as a collection of statistical data that corresponds to a defined structure. In DCAT, and therefore in DCAT-AP and StatDCAT-AP, a dataset is more generally as a collection of data. 
+            The main distinction is that DCAT describes the overall characteristics of a dataset, while QB describes the structure of the data itself. The QB specification recommends Dublin Core terms for the key metadata of a dataset (such as title, description, publisher and licence), and refers to DCAT for additional dataset metadata.
         </p>
         <p>
-            The Data Cube vocabulary provides a means to publish multi-dimensional data, such as statistics, on the web in such a way that it can be linked to related data sets and concepts using the W3C RDF (Resource Description Framework) standard. The model underpinning the Data Cube vocabulary builds upon the core of the SDMX Information Model with its concepts of dimensions, attributes and measures described in a data structure definition. The Data Cube vocabulary is a core foundation which supports extension vocabularies to enable publication of other aspects of statistical data flows or other multi-dimensional data sets. The Data Cube Vocabulary also recognises the use of SDMX cross-domain concepts and code lists on which several statistical data and metadata structures are being standardised.
+            The model underpinning QB builds on the core of the SDMx Information Model version 2.0, with its concepts of dimensions, attributes and measures described in a data structure definition. QB is designed as a core vocabulary that can be extended to publish other aspects of statistical data flows or other multi-dimensional data. 
+            RDF versions of the SDMx cross-domain concepts and code lists are available for use with QB, but they are not a normative part of the specification.
         </p>
         <p>
-            The Data Cube vocabulary was published as a Recommendation by W3C in January 2014.
+            In StatDCAT-AP, the dimension, attribute and measure properties apply to datasets in any distribution format, including SDMx and QB. The Dataset Exchange Working Group (DXWG) of W3C maintains QB under its current charter (2026-2028) and may revise it based on user feature requests.
+        </p>
+    </section>
+    <section id="Cross-Domain Interoperability Framework (CDIF)">
+    <h3>Cross-Domain Interoperability Framework (CDIF)</h3>
+        <p>
+        The <a href="https://cross-domain-interoperability-framework.github.io/cdifbook/introduction.html">Cross-Domain Interoperability Framework (CDIF)</a> is a set of implementation recommendations, based on profiles of common, domain-neutral metadata standards, to support FAIR data exchange across domains. 
+        Its Discovery profile is based on Schema.org, with DCAT recognised as an acceptable alternative, and its data integration profile uses DDI-CDI [[[#DDI-CDI]]]. 
+        StatDCAT-AP descriptions, as an extension of DCAT-AP, can therefore contribute to the discovery of statistical datasets in CDIF-based environments.
         </p>
     </section>
 </section>
@@ -846,29 +874,28 @@ The following webinars have been held for the creation of this release
         <h3>Improve discoverability of statistical datasets on open data portals</h3>
 
         <p>
-            Within the EU, Eurostat is the organization having the mission to provide the European Union with statistics at European level that enable comparisons between countries and regions.
+            Within the EU, <a href="https://ec.europa.eu/eurostat/web/main/about-us/mission-values">Eurostat's mission</a> is to provide high-quality statistics and data on Europe. 
+            To ensure that its statistics are trustworthy, Eurostat follows the quality standards and principles set out in <a href="https://ec.europa.eu/eurostat/web/european-statistical-system/programmes-and-activities/legislation-in-force">EU legislation</a> and in the  <a href="https://ec.europa.eu/eurostat/web/quality/european-quality-standards/european-statistics-code-of-practice">European Statistics Code of Practice</a>. 
+            It also respects <a href="https://ec.europa.eu/eurostat/web/main/about-us/statistical-confidentiality">statistical confidentiality and data protection</a>.
         </p>
         <p>
-            In February 2015, Eurostat published more than 6500 datasets on the European Union Open Data Portal (EU ODP) i.e. about 80% of the datasets in the European Union Open Data Portal. Many of the other datasets on the EU ODP are more elaborated datasets based on input datasets provided by Eurostat. On other governmental open data portals, the quantitative share of statistical data is similarly high.
+            Eurostat published more than 7,600 datasets , and its catalogue is harvested daily by data.europa.eu. Statistical datasets, from Eurostat and from national statistical authorities, also make up a significant part of other public sector open data portals.
         </p>
         <p>
-            So, improving the metadata quality by establishing a dedicated extended profile of DCAT-AP, StatDCAT-AP, for statistical data has an important impact on the already published dataset records.  The improvement increases public and cross-sector access to this category of high-value datasets.
+            Statistics is one of the six thematic categories of high-value datasets defined in Commission Implementing Regulation (EU) 2023/138, which applies since 2024. Better metadata for statistical datasets therefore has a direct impact on the visibility and reuse of a large number of published records. StatDCAT-AP, as an extension of DCAT-AP for statistical data, supports this by making statistical datasets easier to find, understand and reuse across sectors and borders.
         </p>
     </section>
     <section id="federation-of-open-data-portals">
         <h3>Federation of open data portals</h3>
 
         <p>
-            At inter-institutional level, Eurostat plays an important and active role in constantly improving the exchange of statistical data. In the recent past, the most prominent international organizations involved in the compilation of statistical data, including Eurostat, defined and adopted the SDMX standard for the exchange of statistical data. SDMX ensures that the exchange of statistical data happens without loss of information, in particular provenance information. Decision-making at the sending and receiving ends of the exchange is hence based on the same information.
+            At inter-institutional level, Eurostat plays an active role in improving the exchange of statistical data. Eurostat and the other main international organisations that compile statistical data developed and adopted SDMx, the standard for statistical data. SDMx provides common data structures, code lists and concepts, so that the organisations sending and receiving data share the same structural metadata.
         </p>
         <p>
-            Open Data Portals are catalogues of dataset metadata descriptions. Within the European Union, the application profile of the W3C standard DCAT, DCAT-AP, harmonizes the dataset metadata descriptions. By correlating the metadata descriptions provided by SDMX and other existing standards for statistical data, both worlds get better connected. StatDCAT-AP aims to facilitate a better integration of the existing statistical data portals with the Open Data Portals, improving the discoverability of statistical datasets.
+            Open data portals are catalogues of dataset descriptions. In the European Union, DCAT-AP, the application profile of the W3C Data Catalog Vocabulary (DCAT) harmonises these descriptions. Mapping the metadata provided in SDMx and other statistical standards to DCAT-AP connects the statistical and open data communities. StatDCAT-AP aims to facilitate the integration of statistical data portals with the open data portals, and so to improve the discoverability of statistical datasets.
         </p>
         <p>
-            Today Eurostat and the Publications Office have made a first step towards such integration. This experience and the experience gathered during the work to define StatDCAT-AP can be transferred to similar setups in the EU Member States.
-        </p>
-        <p>
-            It should be noted that the objective of StatDCAT-AP is not to cover actual data values. For that the W3C vocabulary Data Cube  exists. Work on StatDCAT-AP may, however, include discussions at this level since it may improve insight.
+            Eurostat publishes its catalogue of datasets as RDF files following DCAT-AP and send it daily to data.europa.eu, the official portal for European data managed by the Publications Office of the European Union. This experience and the experience gathered while defining StatDCAT-AP, can be transferred to similar set-ups in the EU Member States.
         </p>
     </section>
 </section>
@@ -990,7 +1017,7 @@ In addition to the constraints also cross-references are provided to DCAT. To sa
 	<li>E: reused with additional usage notes or additional restrictions compared to DCAT-AP (or DCAT)</li>
 	<li>P: StatDCAT-AP profile specific extension where DCAT-AP had no requirements earlier on specified</li>
 </ul>
-This reuse qualification assessement is w.r.t. a specific version of DCAT. 
+This reuse qualification assessment is w.r.t. a specific version of DCAT. 
 Therefore it may vary over time when new versions of DCAT-AP are created.
 
 
@@ -2044,7 +2071,7 @@ Therefore it may vary over time when new versions of DCAT-AP are created.
                                     An entity (organisation) responsible for making the Catalogue available.
                                 </td>
                                 <td property="skos:scopeNote">
-                                    In case multiple organisations are considered the publishers of the catalogue, it is recommended to use foaf:Group to bundle them into one entity. 
+                                    In case multiple organisations are considered the publishers of the catalogue, it is recommended to use foaf:Group to bundle them into one entity.
                                 </td>
 				<!--
                                 <td>
@@ -3725,7 +3752,7 @@ For instance the data service adheres to the OGC WFS API standard, while the ass
                                     0..*
                                 </td>
                                 <td property="rdfs:comment">
-                                    A page or document about this Data Service
+                                    A page or document about this Data Service.
                                 </td>
                                 <td property="skos:scopeNote">
                                     
@@ -6329,7 +6356,7 @@ For this usage, consult the guidelines in section [[[#UsageGuidelines]]].
                                     0..*
                                 </td>
                                 <td property="rdfs:comment">
-                                    A secondary identifier of the Dataset
+                                    A secondary identifier of the Dataset.
                                 </td>
                                 <td property="skos:scopeNote">
                                     Examples are  MAST/ADS [[MASTADS]], DOI [[DOI]], EZID [[EZID]] or W3ID [[W3ID]].
@@ -6597,7 +6624,9 @@ For this usage, consult the guidelines in section [[[#UsageGuidelines]]].
                                     A statement related to quality of the Dataset, including rating, quality certificate, feedback that can be associated to the Dataset.
                                 </td>
                                 <td property="skos:scopeNote">
-                                    
+                                    This property links a Dataset to a specific statement about its quality, expressed as a dqv:QualityAnnotation of the W3C Data Quality Vocabulary (DQV), for example a quality certificate (dqv:QualityCertificate) or user feedback on the quality of the dataset (dqv:UserQualityFeedback).
+
+It should not be used to link to a full quality or reference metadata report (for example a SIMS, ESMS or ESQRS report, or an SDMx metadata set). Such reports should be linked with the property documentation (foaf:page), and their structure (SIMS, an SDMx Metadata Structure Definition or another standard) should be indicated with dct:conformsTo on the report.
                                 </td>
 				<!--
                                 <td>
@@ -7520,7 +7549,7 @@ For this usage, consult the guidelines in section [[[#UsageGuidelines]]].
                         Usage Note
                     </dt>
                     <dd>
-                        It is recommended to avoid Dataset Series without a dataset in the collection. Therefore at least one Dataset should refer to a Dataset Series using the property in series (dcat:inSeries). 
+                        It is recommended to avoid Dataset Series without a dataset in the collection. Therefore at least one Dataset should refer to a Dataset Series using the property in series (dcat:inSeries).
                     </dd>
                 
                 
@@ -10915,7 +10944,7 @@ They are included in the application profile because they form the range of prop
                     Definition
                 </dt>
                 <dd>
-                    An idea or notion; a unit of thought. 
+                    An idea or notion; a unit of thought.
                 </dd>
                 
 		<dt>
@@ -11572,7 +11601,7 @@ They are included in the application profile because they form the range of prop
                 </dt>
                 <dd>
                     
-This is based on the UN/CEFACT Identifier class. 
+This is based on the UN/CEFACT Identifier class.
                 </dd>
                 
 		<dt>
@@ -12925,7 +12954,7 @@ In this data specification the use is restricted to instances of this class that
                     </div>
                 
 		</td><td>
-                    Number derived from integer by setting the value of minInclusive to be 0. 
+                    Number derived from integer by setting the value of minInclusive to be 0.
 		</td></tr>
             </tbody>
 	</table>
@@ -13022,7 +13051,7 @@ To make this stronger direction towards harmonisation visible in the data exchan
 <li id="cv-d">The property MAY use as range values codes from {codelist} <br/>
 The value space is closed under the codelist, but other values are accepted.
 This expectation is more a hint to be used. 
-As there is no obligation nor strongly suggestion expressed here, the use of other codelists is valid is all cases.
+As there is no obligation or strong recommendation. Other code lists are valid in all cases.
 Therefore validation systems MAY produce warnings but users are free to ignore them.
 No validation in this case is also acceptable.
 </li>
@@ -13030,7 +13059,7 @@ No validation in this case is also acceptable.
 
 <p>
 The first two (and preferably also the others) SHOULD only be used for requirements that can be verified by a machine.
-If the validation can only be realised with the involvement of humans, then a less strong requirement (RECOMMMENDED or MAY) is used, 
+If the validation can only be realised with the involvement of humans, then a less strong requirement (RECOMMENDED or MAY) is used, 
 even if the intention is to be very strict.
 This is to ensure that the provided SHACL representations correspond closely to all use cases possible. 
 Stronger enforcements are left for implementations as they have control on actual data exchange.
@@ -13051,7 +13080,7 @@ The tables below show the usage of the codelists with the expected qualification
 		<tr><td>dct:type</td><td><a href="#Distribution">Distribution</a></td><td><a href="http://publications.europa.eu/resource/dataset/distribution-type">EU Vocabularies Distribution type</a></td><td></td></tr>
 		<tr><td>adms:status</td><td><a href="#Dataset">Dataset</a>, <a href="#DatasetSeries">Dataset Series</a></td><td><a href="http://publications.europa.eu/resource/authority/dataset-status">EU Vocabularies Dataset Status</a></td><td></td></tr>
 		<tr><td>adms:status</td><td><a href="#Distribution">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/distribution-status">EU Vocabularies Distribution Status</a></td><td></td></tr>
-		<tr><td>dcatap:availability</td><td><a href="#Distribution">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/planned-availability">Distribution availability vocabulary</a></td><td>The list of terms for the avalability levels of a dataset distribution in the DCAT-AP  specification.</td></tr>
+		<tr><td>dcatap:availability</td><td><a href="#Distribution">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/planned-availability">Distribution availability vocabulary</a></td><td>The list of terms for the availability levels of a dataset distribution in the DCAT-AP  specification.</td></tr>
 		<tr><td>spdx:algorithm</td><td><a href="#Checksum">Checksum</a></td><td><a href="https://spdx.org/rdf/terms/#d4e2129">Checksum algorithm members</a></td><td>The members listed are considered a controlled vocabulary of supported checksum algorithms.</td></tr>
 		<tr><td><a href="#Distribution.compressionformat">compression format</a></td><td><a href="#Distribution">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td>The members listed are considered a controlled vocabulary of supported compression formats.</td></tr>
 		<tr><td><a href="#Distribution.packagingformat">packaging format</a></td><td><a href="#Distribution">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td>The members listed are considered a controlled vocabulary of supported compression formats.</td></tr>
@@ -13339,7 +13368,7 @@ How multilingual information is handled in systems, for example in indexing and 
     a dcat:DatasetSeries ;
     dct:title "Employment and activity - LFS adjusted series"@en ;
     dct:publisher &lt;http://publications.europa.eu/resource/authority/corporate-body/ESTAT&gt; ;
-    dct:replaces &lt;http://data.europa.eu/88u/datasetseries/fsi_emp_h&gt; ;
+    dct:replaces &lt;http://data.europa.eu/88u/datasetseries/lfsi_emp_h&gt; ;
     dct:relation &lt;https://www.data.gouv.fr/datasets/activite-emploi-et-chomage-enquete-emploi-en-continu&gt; .
 </pre>
         </section>
@@ -13384,9 +13413,9 @@ How multilingual information is handled in systems, for example in indexing and 
     dct:title "Population by age and sex"@en ;
     dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/eq_demo&gt; ;
     dcat:seriesMember 
-&lt;http://data.europa.eu/88u/datasetseries/demo_pjangrou&gt;,  
-&lt;http://data.europa.eu/88u/datasetseries/eq_pop02&gt;,  
-&lt;http://data.europa.eu/88u/datasetseries/eq_pop03&gt; .
+&lt;http://data.europa.eu/88u/dataset/demo_pjangroup&gt;,  
+&lt;http://data.europa.eu/88u/dataset/eq_pop02&gt;,  
+&lt;http://data.europa.eu/88u/dataset/eq_pop03&gt; .
 
 &lt;http://data.europa.eu/88u/dataset/demo_pjangroup&gt;
     a dcat:Dataset ;
@@ -13424,7 +13453,7 @@ How multilingual information is handled in systems, for example in indexing and 
 
 &lt;http://data.europa.eu/88u/dataset/demo_popmdctz&gt;
     a dcat:Dataset ;
-    dct:title "Median age of residents by sex and citizenship (demo_popmdctz)"@en .
+    dct:title "Median age of residents by sex and citizenship (demo_popmdctz)"@en ;
     dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/eq_pop2&gt; .
 </pre>
             </section>
@@ -13471,12 +13500,12 @@ How multilingual information is handled in systems, for example in indexing and 
         </p>
 
         <p>
-            This section is illustrated using the Eurostat dataset <code>ISOC_EB_AIN2</code> — "Enterprises that have used Artificial Intelligence technologies" — which is a typical Eurostat CSV dissemination file following SDMX data structure conventions.
+            This section is illustrated using the Eurostat dataset <code>ISOC_EB_AIN2</code> — "Enterprises that have used Artificial Intelligence technologies" — which is a typical Eurostat CSV dissemination file following SDMx data structure conventions.
             The following three entities work together to provide comprehensive statistical variable documentation:
         </p>
 
         <ul>
-            <li>Table — represents a single CSV file (e.g. a flat SDMX-CSV export) with its metadata and variable definitions.</li>
+            <li>Table — represents a single CSV file (e.g. a flat SDMx-CSV export) with its metadata and variable definitions.</li>
             <li>TableSchema — describes the structure of the table.</li>
             <li>Column — describes individual statistical variables (columns) within the CSV file.</li>
         </ul>
@@ -13487,7 +13516,7 @@ How multilingual information is handled in systems, for example in indexing and 
             <dt>Definition</dt>
             <dd>A table within a CSVW Table Group that represents a single CSV file containing statistical data.</dd>
             <dt>Usage note</dt>
-            <dd>In a StatDCAT-AP context, this is the flat-file representation of a statistical dataset (e.g. an SDMX-CSV export), and its column definitions describe the statistical structure of the data.</dd>
+            <dd>In a StatDCAT-AP context, this is the flat-file representation of a statistical dataset (e.g. an SDMx-CSV export), and its column definitions describe the statistical structure of the data.</dd>
             <dt>Reference in CSVW</dt>
             <dd><a href="https://www.w3.org/TR/tabular-metadata/#tables">csvw:Table</a></dd>
         </dl>
@@ -13513,16 +13542,16 @@ How multilingual information is handled in systems, for example in indexing and 
             <tr>
                 <td><a href="http://purl.org/dc/terms/title">title</a></td>
                 <td>Literal</td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A human-readable title for the table.</td>
                 <td>Provides a descriptive title for the statistical table. May be repeated for multiple languages (e.g. English, French).</td>
             </tr>
             <tr>
                 <td><a href="http://www.w3.org/ns/dcat#keyword">keyword</a></td>
                 <td>Literal</td>
-                <td>0..n</td>
+                <td>0..*</td>
                 <td>A keyword or tag describing the statistical table.</td>
-                <td>Provides terms to support search and discovery. Recommended values include statistical domain codes, thematic keywords, or SDMX dataflow identifiers.</td>
+                <td>Provides terms to support search and discovery. Recommended values include statistical domain codes, thematic keywords, or SDMx dataflow identifiers.</td>
             </tr>
             <tr>
                 <td><a href="http://www.w3.org/ns/csvw#tableSchema">tableSchema</a></td>
@@ -13555,9 +13584,9 @@ How multilingual information is handled in systems, for example in indexing and 
         </thead>
         <tbody>
             <tr>
-                <td>columns (http://www.w3.org/ns/csvw#columns)</td>
+                <td><a href="http://www.w3.org/ns/csvw#columns">columns</a></td>
                 <td>Columns</td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A column node defines metadata for one statistical variable (column) in the CSV file.</td>
                 <td>Each column node describes one statistical variable: a dimension (e.g. geo, TIME_PERIOD, nace_r2), an attribute (e.g. OBS_FLAG, CONF_STATUS), a unit of measure (e.g. unit), or the observation value (OBS_VALUE). Each column must be identified by a fragment URI to allow statistical role annotations to reference it.</td>
             </tr>
@@ -13567,11 +13596,18 @@ How multilingual information is handled in systems, for example in indexing and 
         <p>Example - Table and Table Schema for ISOC_EB_AIN2:</p>
 
         <pre class="json">{
-    "@context": ["http://www.w3.org/ns/csvw", {"@language": "en"}],
+    "@context": [
+        "https://www.w3.org/ns/csvw.jsonld",
+        {
+        "@language": "en",
+        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
+        "dct": "http://purl.org/dc/terms/"
+        }
+    ],
     "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
     "@type": "Table",
     "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV",
-    "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
+    "dct:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
     "dcat:keyword": ["artificial intelligence", "enterprises", "ICT"],
     "tableSchema": {
         "columns": [
@@ -13623,14 +13659,14 @@ How multilingual information is handled in systems, for example in indexing and 
             </tr>
             <tr>
                 <td><a href="http://www.w3.org/ns/csvw#titles">title</a></td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A human-readable label for the statistical variable.</td>
                 <td>Provides a descriptive, language-tagged label for the column.
                     Must exactly match the column header in the CSV file.</td>
             </tr>
             <tr>
                 <td><a href="http://purl.org/dc/terms/description">description</a></td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A textual description of the statistical variable.</td>
                 <td>Explains the meaning of the variable in the statistical context.</td>
             </tr>
@@ -13649,7 +13685,7 @@ How multilingual information is handled in systems, for example in indexing and 
         </tbody>
         </table>
 
-        <h5>Describing statistical roles of columns</h5>
+        <h4>Describing statistical roles of columns</h4>
 
         <p>
             CSVW provides a rich set of properties to describe columns — their names, titles, and datatypes, and optionally their mapping to external concepts via <code>csvw:propertyUrl</code>.
@@ -13663,11 +13699,18 @@ How multilingual information is handled in systems, for example in indexing and 
         <p>Complete example:</p>
 
         <pre class="json">{
-  "@context": ["http://www.w3.org/ns/csvw", {"@language": "en"}],
+  "@context": [
+        "https://www.w3.org/ns/csvw.jsonld",
+        {
+        "@language": "en",
+        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
+        "dct": "http://purl.org/dc/terms/"
+        }
+    ],
   "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
   "@type": "Table",
   "url": {"@id": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV"},
-  "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
+  "dct:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
   "dcat:keyword": [ "artificial intelligence", "enterprises", "ICT" ],
   "http://data.europa.eu/s1n/dimension": [
     { "@id": "#col-freq" },
@@ -13692,7 +13735,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "freq",
             "titles": "Frequency",
-            "dcterms:description": "Frequency of data collection. A = Annual.",
+            "dct:description": "Frequency of data collection. A = Annual.",
             "datatype": "string"
         },
         {
@@ -13700,7 +13743,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "size_emp",
             "titles": "Enterprise size class",
-            "dcterms:description": "Size of enterprise by number of employees. GE10 = 10 or more employees.",
+            "dct:description": "Size of enterprise by number of employees. GE10 = 10 or more employees.",
             "datatype": "string"
         },
         {
@@ -13708,7 +13751,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "nace_r2",
             "titles": "Economic activity (NACE Rev. 2)",
-            "dcterms:description": "Economic sector of the enterprise per NACE Rev. 2 classification.",
+            "dct:description": "Economic sector of the enterprise per NACE Rev. 2 classification.",
             "datatype": "string",
             "propertyUrl": "http://data.europa.eu/ux2/nace2"
         },
@@ -13717,7 +13760,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "indic_is",
             "titles": "ICT indicator",
-            "dcterms:description": "Specific ICT/AI statistical indicator being measured.",
+            "dct:description": "Specific ICT/AI statistical indicator being measured.",
             "datatype": "string"
         },
         {
@@ -13725,7 +13768,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "unit",
             "titles": "Unit of measure",
-            "dcterms:description": "Unit expressing the measurement scale. PC_ENT = percentage of enterprises.",
+            "dct:description": "Unit expressing the measurement scale. PC_ENT = percentage of enterprises.",
             "datatype": "string"
         },
         {
@@ -13733,7 +13776,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "geo",
             "titles": "Geographical area",
-            "dcterms:description": "Country or geographic aggregate. ISO 3166-1 alpha-2 and Eurostat aggregate codes.",
+            "dct:description": "Country or geographic aggregate. ISO 3166-1 alpha-2 and Eurostat aggregate codes.",
             "datatype": "string"
         },
         {
@@ -13741,7 +13784,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "TIME_PERIOD",
             "titles": "Reference period",
-            "dcterms:description": "Reference year of the observation. Four-digit year.",
+            "dct:description": "Reference year of the observation. Four-digit year.",
             "datatype": "gYear"
         },
         {
@@ -13749,7 +13792,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "OBS_VALUE",
             "titles": "Observation value",
-            "dcterms:description": "Percentage of enterprises satisfying the indicator criterion.",
+            "dct:description": "Percentage of enterprises satisfying the indicator criterion.",
             "datatype": "decimal"
         },
         {
@@ -13757,7 +13800,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "OBS_FLAG",
             "titles": "Observation flag",
-            "dcterms:description": "Flag qualifying the observation: b=break in series, e=estimated, p=provisional, u=unreliable.",
+            "dct:description": "Flag qualifying the observation: b=break in series, e=estimated, p=provisional, u=unreliable.",
             "datatype": "string"
         },
         {
@@ -13765,7 +13808,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "CONF_STATUS",
             "titles": "Confidentiality status",
-            "dcterms:description": "Confidentiality restriction on the observation. Empty = not confidential.",
+            "dct:description": "Confidentiality restriction on the observation. Empty = not confidential.",
             "datatype": "string"
         }
     ]
@@ -13855,7 +13898,7 @@ How multilingual information is handled in systems, for example in indexing and 
 Implementing the StatDCAT-AP data specification in a data exchange between two systems raises also technical questions.
 <p/>
 
-<h4>JSON-LD context file</h4>
+<h3>JSON-LD context file</h3>
 
 One common technical question is the format in which the data is being exchanged. 
 For StatDCAT-AP conformance, it is not mandatory that this happens in a RDF serialisation, but the exchanged format SHOULD be unambiguously be transformable into RDF.
@@ -13864,10 +13907,10 @@ JSON-LD is a W3C Recommendation [[[json-ld11]]] that provided a standard approac
 The provided JSON-LD context file can be used by implementers to base their data exchange upon, and so create a StatDCAT-AP conformant data exchange.
 This JSON-LD context is not normative, i.e. other JSON-LD contexts are allowed to create a conformant StatDCAT-AP data exchange.
 <p/>
-The JSON-LD context file downloadable <a href="./context/statdcaap.jsonld">here</a>.
+The JSON-LD context file downloadable <a href="./context/statdcatap.jsonld">here</a>.
 
 <p/>
-<h4>Identifiers</h4>
+<h3>Identifiers</h3>
 For implementers, the requirement to being able to exchange data as RDF impacts the design of the exchange format and the data management. 
 One aspect, the use of identifiers, needs special attention as it influences the interpretation by others. 
 StatDCAT-AP is used mostly in a harvesting network: where one catalogue harvests from other. 
@@ -13878,7 +13921,7 @@ More on this identifier challenge and possible solution approaches are documente
 
 
 <p/>
-<h4>Validation</h4>
+<h3>Validation</h3>
 To verify if the data exchange is (technically) conformant to StatDCAT-AP, the exchanged data can be validated using the provided SHACL shapes. 
 SHACL is a W3C Recommendation to express constraints on a RDF knowledge graph. 
 The provided SHACL shapes allow to check whether an StatDCAT-AP catalogue expressed in a RDF serialization is valid.
@@ -13948,7 +13991,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
 
 # Derived dataset 1
 &lt;http://data.europa.eu/88u/dataset/lqutym4nv76rqtpmvaedq&gt; a dcat:Dataset;
-    dct:title "Production in industry - total (excluding construction)"@en , 
+    dct:title "Production in industry - total (excluding construction)"@en ; 
     dct:publisher &lt;http://publications.europa.eu/resource/authority/corporate-body/ESTAT&gt;;
     dct:accrualPeriodicity &lt;http://publications.europa.eu/resource/authority/frequency/MONTHLY&gt;;
     dct:source &lt;http://data.europa.eu/88u/dataset/dzzomwhlfy7s3kylnvaslg&gt;.
@@ -14112,6 +14155,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
 @prefix dct: &lt;http://purl.org/dc/terms/&gt; .
 @prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix statdcatap: &lt;http://data.europa.eu/s1n/&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 
 &lt;#myStatDCAT-AP-catalogue&gt; a dcat:Catalog ;
     dcat:catalog &lt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:ISOC_EB_AIN2(1.0)&gt; ;
@@ -14172,9 +14216,9 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
             The recommended approach is to set the status to <code>DISCONTINUED</code>.
         </p>
 <pre class="turtle">
+@prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
 @prefix dct: &lt;http://purl.org/dc/terms/&gt; .
 @prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
-@prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
 
 # A discontinued dataset
 &lt;http://data.europa.eu/88u/dataset/BLDnj0ne0SQOtKpT7KCLw&gt; a dcat:Dataset ;
@@ -14184,7 +14228,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
 
 # A new dataset series
 &lt;http://data.europa.eu/88u/dataset/zhwwkeo1ub6mitt0hopq&gt; a dcat:DatasetSeries ;
-    dct:title "Employees - remote working (NACE Rev. 1.1 activity)"@en .
+    dct:title "Employees - remote working (NACE Rev. 1.1 activity)"@en ;
     dct:replaces &lt;http://data.europa.eu/88u/dataset/BLDnj0ne0SQOtKpT7KCLw&gt; .</pre>
 
     <p>
@@ -14198,7 +14242,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
   <section class="informative">
   <h2>Inverse properties</h2>
   <p>
-    The W3C DCAT specification introduces for some relationships two properties which are eachothers inverse. 
+    The W3C DCAT specification introduces for some relationships two properties which are each others inverse. 
     In general, this may lead to situations that data exchanges based on different DCAT profiles require reasoning to align.
   </p>
   <p>
@@ -14213,11 +14257,11 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     Implementers are still free to use the inverse to optimise their data management. 
   </p>
   <p>
-    As note to this discussion: when exhanging DCAT as an RDF graph the impact of the directionality is reduced because
+    As note to this discussion: when exchanging DCAT as an RDF graph the impact of the directionality is reduced because
   </p>
   <ul>
     <li>
-      RDF statements are non-ordered and grouping according to directionality is more for human readibility than technically enforced.
+      RDF statements are non-ordered and grouping according to directionality is more for human readability than technically enforced.
     </li>
     <li>
       SPARQL allows to query in any direction simply by switching the subject and object variables.
@@ -14227,24 +14271,23 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
   
 <section id="mapping-sdmx-to-statdcat-ap" class="appendix">
 
-  <h2>Mapping SDMX to StatDCAT-AP</h2>
+  <h2>Mapping SDMx to StatDCAT-AP</h2>
 
 	<section id="mapping-sdmx-to-statdcat-ap-scope">
     <h3>Scope</h3>
     <p>
-      The scope of this section is to describe the mapping of StatDCAT-AP to the SDMX Information Model. This is achieved by means of schematic diagrams of the SDMX Information Model and also by a worked example where the SDMX-ML content is mapped to the classes and properties of DCAT-AP.
+      The scope of this section is to describe the mapping of StatDCAT-AP to the SDMx Information Model. This is achieved by means of schematic diagrams of the SDMx Information Model and also by a worked example where the SDMx-ML content is mapped to the classes and properties of DCAT-AP.
     </p>
     <p>
       The intent of this mapping is twofold:
     </p>
     <ol>
       <li>
-        It enables organisations using SDMX to know which metadata structures to use in order to generate DCAT-AP compliant messages directly from their SDMX metadata repositories (such as an SDMX Registry).
+        It enables organisations using SDMx to know which metadata structures to use in order to generate DCAT-AP compliant messages directly from their SDMx metadata repositories (such as an SDMx Registry).
       </li>
       <li>
-        It enables organisations that intend to use SDMX-ML structural metadata as format for the Transformation Mechanism (described in Annex V of this specification) to map SDMX-ML elements or attributes to DCAT-AP classes or properties.
+        It shows organisations how to map elements and attributes from SDMx-ML structural metadata to DCAT-AP classes and properties, using the example files in Annex B.
       </li>
-	  <!--"Described in section IV" to change-->
     </ol>
   </section>
  
@@ -14256,34 +14299,34 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig01.png"/>
     </a>
     <figcaption>
-      Schematic map of SDMX Classes to DCAT-AP.
-      This diagram highlights the high-level SDMX classes that provide the metadata required by StatDCAT-AP and their correspondences to DCAT-AP entities.
+      Schematic map of SDMx Classes to DCAT-AP.
+      This diagram highlights the high-level SDMx classes that provide the metadata required by StatDCAT-AP and their correspondences to DCAT-AP entities.
     </figcaption>
   </figure>
 
   <p>
-    This is a schematic diagram of those high level classes in the SDMX Information Model that provide the metadata required by StatDCAT-AP.
+    This is a schematic diagram of those high level classes in the SDMx Information Model that provide the metadata required by StatDCAT-AP.
   </p>
 
   <p>A narrative explanation is:</p>
   <ol>
     <li>
-    The DCAT Catalogue is mapped to an SDMX Category Scheme. The Category can link to any other structural metadata object in SDMX using a Categorisation. The Categorisation provides the link, i.e. the Categorisation references both the object and the Category to which it is linked. Two Categories are present in the Category Scheme representing the DCAT-Catalogue, one for linking the Dataflows, and one for linking the Category Scheme containing the topic themes.  There will be multiple Categorisations, each one linking the object (e.g. Dataflow) to the relevant Category. Therefore, for instance, there will be one Categorisation for each Dataflow, each Categorisation referencing the same Category. In this way all of the Dataflows that are contained in the catalogue are linked to the same Category.
+    The DCAT Catalogue is mapped to an SDMx Category Scheme. The Category can link to any other structural metadata object in SDMx using a Categorisation. The Categorisation provides the link, i.e. the Categorisation references both the object and the Category to which it is linked. Two Categories are present in the Category Scheme representing the DCAT-Catalogue, one for linking the Dataflows, and one for linking the Category Scheme containing the topic themes.  There will be multiple Categorisations, each one linking the object (e.g. Dataflow) to the relevant Category. Therefore, for instance, there will be one Categorisation for each Dataflow, each Categorisation referencing the same Category. In this way all of the Dataflows that are contained in the catalogue are linked to the same Category.
     </li>
     <li>
-    The StatDCAT-AP Dataset maps to the SDMX Dataflow. 
+    The StatDCAT-AP Dataset maps to the SDMx Dataflow. 
     </li>
     <li>
-    Dimension and Attribute in the StatDCAT-AP Dataset map to Dimension and Attribute in the SDMX Data Structure
+    Dimension and Attribute in the StatDCAT-AP Dataset map to Dimension and Attribute in the SDMx Data Structure
     </li>
     <li>
-    The DCAT Category Scheme maps to the SDMX Category Scheme. However, it should be noted that this Category Scheme will be different from the one that contains the DCAT Catalogue. The Categories in this Category Scheme are the topics or themes that categorise the type of data. Each Category links to the Dataflows that are relevant to the topic by means of a Categorisation. A Dataflow may be linked to many such topics (Categories) and a topic (Category) can be linked to many Dataflows.
+    The DCAT-AP Category Scheme (<code>skos:ConceptScheme</code>), referenced from the Catalogue by <code>dcat:themeTaxonomy</code>, maps to an SDMx Category Scheme. This Category Scheme is different from the SDMx Category Scheme that corresponds to the DCAT-AP Catalogue itself. Its Categories are the topics or themes used to classify the data. In SDMx, each Category is linked to the relevant Dataflows by a Categorisation. In DCAT-AP, this link is expressed with dcat:theme, from the Dataset to the Category. A Dataflow can be linked to several Categories, and a Category can be linked to several Dataflows.
     </li>
     <li>
-    The DCAT Distribution maps to the SDMX Provision Agreement which links a Data Provider with a Dataflow. The Data Provider and the Dataflow have a many-to- many association, each one-to-one association is represented as a Provision Agreement. The actual data source for one Data Provider and its linked Dataflow is the Registered Data Source linked to the Provision Agreement. The URL of the Registered Data Source is a link to a data source, which can be a URL that resolves to an actual set of data or it may be a URL to a web service that can be queried for the data. SDMX makes a distinction between the two.
+    The DCAT Distribution maps to the SDMx Provision Agreement which links a Data Provider with a Dataflow. The Data Provider and the Dataflow have a many-to- many association, each one-to-one association is represented as a Provision Agreement. The actual data source for one Data Provider and its linked Dataflow is the Registered Data Source linked to the Provision Agreement. The URL of the Registered Data Source is a link to a data source, which can be a URL that resolves to an actual set of data or it may be a URL to a web service that can be queried for the data. SDMx makes a distinction between the two.
     </li>
     <li>
-    The DCAT Agent maps to the SDMX Agency which is the “Maintenance Agency” for the metadata such as the Dataflow. Note that in SDMX the Maintenance Agency is maintained in a different scheme from the Data Provider. So, the Data Provider is a different construct from the Agency. In SDMX the Data Provider (of the actual data) can be different from the Maintenance Agency of the metadata describing the data (the SDMX Dataflow): they may both have the same Id but are different entities.
+    The DCAT Agent maps to the SDMx Agency which is the “Maintenance Agency” for the metadata such as the Dataflow. Note that in SDMx the Maintenance Agency is maintained in a different scheme from the Data Provider. So, the Data Provider is a different construct from the Agency. In SDMx the Data Provider (of the actual data) can be different from the Maintenance Agency of the metadata describing the data (the SDMx Dataflow): they may both have the same Id but are different entities.
     </li>
   </ol>
 
@@ -14292,7 +14335,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig02.png"/>
     </a>
     <figcaption>
-      DCAT-AP Model mapped to SDMX Model Classes.
+      DCAT-AP Model mapped to SDMx Model Classes.
       This figure shows the same mapping as Figure&nbsp;1 but from the perspective of the DCAT-AP model.
     </figcaption>
   </figure>
@@ -14305,9 +14348,9 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     <h4>Introduction</h4>
   
     <p>
-      This example shows how the SDMX structural metadata are mapped to the DCAT-AP classes and properties.
-      The mapping shows the XML instances of the structural metadata authored in an SDMX Registry and
-      exported as SDMX‑ML.
+      This example shows how the SDMx structural metadata are mapped to the DCAT-AP classes and properties.
+      The mapping shows the XML instances of the structural metadata authored in an SDMx Registry and
+      exported as SDMx‑ML.
     </p>
 
     <figure id="fig-example-metadata-overview">
@@ -14316,24 +14359,24 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       </a>
       <figcaption>
         Metadata Used in the Mapping Example.
-        This shows the schematic diagram of the high level SDMX classes and the content of these for the instance of these classes used in the examples that follow.
+        This shows the schematic diagram of the high level SDMx classes and the content of these for the instance of these classes used in the examples that follow.
       </figcaption>
     </figure>
 
     <p>A narrative explanation is:</p>
     <ol>
       <li>
-        The SDMX Category Scheme containing the DCAT Catalogue has two Categories:
+        The SDMx Category Scheme containing the DCAT Catalogue has two Categories:
         one called <em>TOPIC_SCHEMES</em>, linking to the DCAT Category Scheme of MDR Themes;
         and one called <em>DATASETS</em>, linking to all the DCAT Datasets
-        (in SDMX this is a Dataflow) listed in the Catalogue.
+        (in SDMx this is a Dataflow) listed in the Catalogue.
       </li>
       <li>
         In the example two Dataflows are present: <code>DF_HC58</code> (Census Hub Hypercube 58)
         and <code>Cens01_neisco</code> (Census data by education and occupation). Both are
         maintained by Eurostat (<code>Agency=ESTAT</code>).
         <code>DF_HC58</code> shows how a Category can link to multiple Dataflows,
-        while <code>Cens01_neisco</code> is used for the detailed mapping of SDMX
+        while <code>Cens01_neisco</code> is used for the detailed mapping of SDMx
         to the StatDCAT‑AP classes - Dataset, Distribution, Category Scheme, Agent.
       </li>
       <li>
@@ -14341,7 +14384,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
         number of Dimensions including Age, Sex, Geography and one Attribute, Observation Status.
       </li>
       <li>
-        The SDMX Category Scheme containing the statistical themes has the name <em>MDR Themes</em> in the example.
+        The SDMx Category Scheme containing the statistical themes has the name <em>MDR Themes</em> in the example.
       </li>
       <li>
         The Provision Agreement containing the DCAT Distribution in the example is named
@@ -14350,21 +14393,19 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       a web service that can be queried for the data.
       </li>
       <li>
-        The SDMX Agency containing the DCAT Agent is <code>ESTAT</code>. The Data Provider is a
+        The SDMx Agency containing the DCAT Agent is <code>ESTAT</code>. The Data Provider is a
         different construct from the <code>ESTAT</code> Agency, but in this example it is given use the same ID (<code>ESTAT</code>).
       </li>
       <li>
-        The URL in the Registered Data Source
-        (<a href="http://www.ec.europa.eu/eurostat/SDMX/diss-web/rest">http://www.ec.europa.eu/eurostat/SDMX/diss-web/rest</a>)
-        is the <code>dcat:accessURL</code> in the DCAT Distribution.
+        The DCAT Dataset <a href="http://data.europa.eu/88u/dataset/7oel7iuhowunebrbyyyluq">http://data.europa.eu/88u/dataset/7oel7iuhowunebrbyyyluq</a> in the European Data Portal has a DCAT Distribution whose <code>dcat:downloadURL</code> is <a href="https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/cens_01neisco?format=tsv&compressed=true">https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/cens_01neisco?format=tsv&compressed=true</a>.
       </li>
     </ol>
   </section>
 
   <section id="mapping-sdmx-to-statdcat-ap-example-sdmx-annotations">
-    <h4>SDMX Annotations</h4>
+    <h4>SDMx Annotations</h4>
     <p>
-      SDMX does not support some of the mandatory or recommended properties of DCAT-AP. However, SDMX has an extensibility mechanism called <em>Annotations</em>. Annotations can be added to any SDMX object that can be identified.
+      SDMx does not support some of the mandatory or recommended properties of DCAT-AP. However, SDMx has an extensibility mechanism called <em>Annotations</em>. Annotations can be added to any SDMx object that can be identified.
     </p>
 
     <figure id="fig-sdmx-annotation-schema">
@@ -14372,7 +14413,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
         <img src="html/appendices/annex-I-fig04.png"/>
       </a>
       <figcaption>
-        SDMX XML schema specification for <code>Annotation</code>.
+        SDMx XML schema specification for <code>Annotation</code>.
       </figcaption>
     </figure>
 
@@ -14397,7 +14438,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     <h4>Explanation of the mapping diagrams</h4>
 
     <p>
-      In all cases the mapping is shown between the DCAT-AP property and the location of the property in an SDMX XML message. Table 1 under the mapping diagram maps the DCAT-AP properties to the corresponding SDMX XML elements or attributes. In all cases the SDMX message is a &lt;Structure&gt; message (i.e. the start tag is the &lt;Structure&gt; element) 
+      In all cases the mapping is shown between the DCAT-AP property and the location of the property in an SDMx XML message. Table 1 under the mapping diagram maps the DCAT-AP properties to the corresponding SDMx XML elements or attributes. In all cases the SDMx message is a &lt;Structure&gt; message (i.e. the start tag is the &lt;Structure&gt; element) 
       <br/>e.g.  <a href="html/appendices/annex-I-fig05.png" target="_blank">
         <img src="html/appendices/annex-I-fig05.png"/>
       </a>
@@ -14422,16 +14463,16 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
         <img src="html/appendices/annex-I-fig09.png"/>
       </a>
       <figcaption>
-        SDMX-DCAT mapping example for the DCAT Catalogue
+        SDMx-DCAT mapping example for the DCAT Catalogue
       </figcaption>
     </figure>
 
   <table class="simple">
-    <caption>Table 1 DCAT-AP properties mapped to the corresponding SDMX XML elements or attributes</caption>
+    <caption>Table 1 DCAT-AP properties mapped to the corresponding SDMx XML elements or attributes</caption>
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Element.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -14468,7 +14509,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
         <img src="html/appendices/annex-I-fig10.png"/>
       </a>
       <figcaption>
-        Schematic showing links between SDMX Categories and other SDMX objects 
+        Schematic showing links between SDMx Categories and other SDMx objects 
       </figcaption>
     </figure>
 
@@ -14486,7 +14527,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <thead>
         <tr>
           <th>DCAT-AP Property</th>
-          <th>SDMX Element or Element.Attribute</th>
+          <th>SDMx Element or Element.Attribute</th>
         </tr>
       </thead>
       <tbody>
@@ -14526,7 +14567,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig12.png"/>
     </a>
     <figcaption>
-      SDMX to DCAT mapping example for the StatDCAT-AP Dataset
+      SDMx to DCAT mapping example for the StatDCAT-AP Dataset
     </figcaption>
   </figure>
 
@@ -14534,12 +14575,12 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Element.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
       <tr><td><code>dcat:distribution</code></td><td>AnnotationURL</td></tr>
-      <tr><td><code>dcat:keyword</code></td><td>AnnotatationText</td></tr>
+      <tr><td><code>dcat:keyword</code></td><td>AnnotationText</td></tr>
       <tr><td><code>dct:publisher</code></td><td>Dataflow.agencyID</td></tr>
       <tr><td><code>dcat:theme</code></td><td>AnnotationURL</td></tr>
       <tr><td><strong><code>statdcatap:numSeries</code></strong></td><td><strong>AnnotationText</strong></td></tr>
@@ -14554,19 +14595,19 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig13.png"/>
     </a>
     <figcaption>
-      Linking a Dataflow to the SDMX Category (Topic)
+      Linking a Dataflow to the SDMx Category (Topic)
     </figcaption>
   </figure>
 
   <p>
-    This links the Dataflow cens_01neisco version 1.0 maintained by ESTAT to the Category SOCI in the Category Scheme representing the MDR Themes (MDR_THEMES). This (SDMX) Category is the map to the dcat:theme.
+    This links the Dataflow cens_01neisco version 1.0 maintained by ESTAT to the Category SOCI in the Category Scheme representing the MDR Themes (MDR_THEMES). This (SDMx) Category is the map to the dcat:theme.
 	</p>
 	<p>
     <br/><strong>Property and Attribute Property</strong> 
     <br/>The URL must resolve to a qb:dimension or qb:attribute.</p>
    <p>
 	<br/><strong>Quality Annotation</strong> 
-    <br/>If required as SDMX structural metadata this will be an Annotation in the Dataflow
+    <br/>If required as SDMx structural metadata this will be an Annotation in the Dataflow
   </p>
 
   <figure id="fig-14-annotation-mapping">
@@ -14574,7 +14615,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig14.png"/>
     </a>
     <figcaption>
-      SDMX to DCAT mapping example for the StatDCAT-AP Annotation
+      SDMx to DCAT mapping example for the StatDCAT-AP Annotation
     </figcaption>
   </figure>
   </section>
@@ -14587,7 +14628,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig15.png"/>
     </a>
     <figcaption>
-      Linking a Distribution to the SDMX Provision Agreement
+      Linking a Distribution to the SDMx Provision Agreement
     </figcaption>
   </figure>
 
@@ -14595,7 +14636,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Eelement.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -14610,7 +14651,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig16.png"/>
     </a>
     <figcaption>
-      Linking a Distribution (accessURL) to the SDMX Provision Agreement
+      Linking a Distribution (accessURL) to the SDMx Provision Agreement
     </figcaption>
   </figure>
 
@@ -14618,7 +14659,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Element.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -14635,7 +14676,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
       <img src="html/appendices/annex-I-fig17.png"/>
     </a>
     <figcaption>
-     Linking an Agent to the SDMX Agency
+     Linking an Agent to the SDMx Agency
     </figcaption>
   </figure>
 
@@ -14643,7 +14684,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Eelement.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -14656,318 +14697,17 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
   <section id="mapping-sdmx-to-statdcat-ap-summary">
     <h4 id="summary">Summary</h4>
     <p>
-      The mapping above is the recommended mapping between SDMX classes and attributes and DCAT-AP classes and properties. Clearly, an organisation is free to use whatever input source(s) it wishes, including a mixture of sources. The use of SDMX Annotations to curate the DCAT-AP properties is a recommendation for those organisations that wish to use 100% SDMX structural metadata for this mapping. In order to achieve interoperability between systems, StatDCAT-AP will specify a controlled vocabulary for the AnnotationTitle (this contains the DCAT-AP property).
+      The mapping above is the recommended mapping between SDMx classes and attributes and DCAT-AP classes and properties. Clearly, an organisation is free to use whatever input source(s) it wishes, including a mixture of sources. The use of SDMx Annotations to curate the DCAT-AP properties is a recommendation for those organisations that wish to use 100% SDMx structural metadata for this mapping. In order to achieve interoperability between systems, StatDCAT-AP will specify a controlled vocabulary for the AnnotationTitle (this contains the DCAT-AP property).
     </p>
   </section>
 </section>
 
-  <section id="annex-II-transformation-mechanism" class="appendix">
-  <h2>SDMX-BASED TRANSFORMATION MECHANISM</h2>
-
-  <section id="annex-II-scope">
-    <h3>Scope of this section</h3>
-    <p>
-      The scope of this section is to describe a mechanism intended to assist statistical organisations to create StatDCAT-AP messages without the need for the organisation to understand the syntax and rules of DCAT-AP. This mechanism is referred to as here the “Transformation Mechanism”.
-    </p>
-    <p>
-      Whilst any organisation is free to choose whichever mechanism it prefers in order to create and publish DCAT-AP RDF, it is the intention that the Transformation Mechanism described here will be provided in the form of tools that an organisation can use to convert an XML file based on SDMX-formatted structures (SDMX-ML) into DCAT-AP.
-    </p>
-    <p>
-      The intent of this Transformation Mechanism is to assist organisations that do not wish to invest in resources to understand RDF technologies and vocabularies and thus to encourage organisations to use DCAT-AP to publish the content of their open data. Whilst the two formats used in this Transformation Mechanism will be familiar to organisations already using SDMX, the Metadata Set variant of the format is a very simple XML structure and it should therefore be easy for organisations with general XML skills to create the metadata required from their own metadata sources, even if they do not use SDMX.
-    </p>
-    <p>
-      The Transformation Mechanism is first explained. This is followed by an example of the mapping of the input format used by the Transformation Mechanism to the DCAT-AP properties.
-    </p>
-  </section>
-
-  <section id="annex-II-transformation-mechanism">
-    <h3>Transformation mechanism</h3>
-    <p>
-      The essence of this mechanism is shown in the following diagram and explanation.
-    </p>
-
-    <figure id="fig-20-intermediary-mechanism">
-      <a href="html/appendices/annex-II-fig01.png"target="_blank">
-      <img src="html/appendices/annex-II-fig01.png"/>
-    </a>
-      <figcaption>Diagram of the flow of metadata though the Intermediary Mechanism</figcaption>
-    </figure>
-
-    <p>
-      The structural metadata required to populate the DCAT-AP can be derived from many types of source. The sources may be multiple and may include a maintained structural metadata repository which could be an SDMX-compliant source such as an SDMX Registry.
-    </p>
-    <p>
-      The metadata required for the intermediary format may be made available either as SDMX structural metadata or as an SDMX metadata set. Both of these options are described later in this section.
-    </p>
-    <p>
-      The metadata provided is read by a “Data Reader” which understands the format of the metadata stream (i.e. SDMX structural metadata or SDMX metadata set), and makes these metadata available to a Data Writer via an API that is conformant to the SDMX Common Component Architecture. The Data Writer creates the DCAT-AP output. Therefore, the Transformation Mechanism comprises two Data Readers (one for each of the two formats) and one Data Writer. It should be noted that under the SDMX Common Component Architecture, the Data Reader and the Data Writer are totally independent from each other and so any Data Reader can supply data to any Data Writer. Thus the Data Readers and Writers can be integrated into an organisation’s system or can be built easily into transformation tools. There are a number of SDMX validation and transformation tools that can be extended to use these two Data Readers and the DCAT-AP Data Writer.
-    </p>
-  </section>
-
-  <section id="annex-II-transformation-input-formats">
-    <h3>Transformation input formats</h3>
-
-    <section id="annex-II-choice-of-mechanisms">
-      <h4>Choice of mechanisms</h4>
-      <p>
-        It is the responsibility of the user system to extract the metadata from the metadata source(s) and write the metadata to the relevant transformation input format. So, the question that requires an answer is “why, then, not just create DCAT-AP directly?”
-      </p>
-      <p>
-        Of course if an organisation can create DCAT-AP messages directly from its own systems, then it should do so. However, if an organisation is not comfortable with this direct approach (e.g., because it does not have RDF skills, or it already has SDMX systems in place and is more familiar with SDMX formats) then the Transformation Mechanism is an attractive approach as it uses SDMX formats and has built-in validation procedures ensuring that the metadata are DCAT-AP-compliant.
-      </p>
-    </section>
-
-    <section id="annex-II-sdmx-structural-metadata">
-      <h4>SDMX Structural Metadata</h4>
-      <p>
-        The format is an SDMX Structure Message. The mapping of SDMX to DCAT-AP has been described in Annex I of this specification and examples of the mapping are also given in that Annex.
-      </p>
-      <p>
-        However, there is one difference between the mapping given in Annex I and the format used in the Transformation Mechanism. This concerns the accessURL of the DCAT Distribution. In SDMX the Registration element is not an output in the SDMX Structure Message, it is an output in the SDMX Registry Interface Message. Therefore, for the purpose of this transformation this metadata is represented as an Annotation in the Provision Agreement.
-      </p>
-      <p>
-        So, taking the example from Annex I:
-      </p>
-
-      <figure id="fig-21-accessurl-from-section-9">
-        <a href="html/appendices/annex-II-fig02.png"target="_blank">
-      <img src="html/appendices/annex-II-fig02.png"/>
-    </a>
-        <figcaption>From Section 9 - Linking a Distribution (accessURL) to the SDMX Provision Agreement</figcaption>
-      </figure>
-
-      <p>
-        Using the Transformation Mechanism the output is the following:
-      </p>
-
-      <figure id="fig-22-transformation-format-accessurl">
-       <a href="html/appendices/annex-II-fig03.png"target="_blank">
-      <img src="html/appendices/annex-II-fig03.png"/>
-    </a>
-        <figcaption>Transformation format - Linking a Distribution (accessURL) to the SDMX Provision Agreement</figcaption>
-      </figure>
-
-      <p>
-        So, the full example of the Provision Agreement will look like this:
-      </p>
-
-      <figure id="fig-23-provision-agreement-example">
-        <a href="html/appendices/annex-II-fig04.png"target="_blank">
-      <img src="html/appendices/annex-II-fig04.png"/>
-    </a>
-        <figcaption>Example of a Provision Agreement for DCAT-AP Distribution</figcaption>
-      </figure>
-
-      <p>
-        The full example of the Structure Message is shown in Annex III.
-      </p>
-      <p>
-        It is a simple software development to create an extract process from an SDMX Registry to create the SDMX format required for the Transformation Mechanism, as the relevant metadata can be retrieved using SDMX web services which are supported already by an SDMX Registry.
-      </p>
-    </section>
-
-    <section id="annex-II-sdmx-metadata-set">
-      <h4>SDMX Metadata Set</h4>
-      
-      <section>
-        <h5>Structure</h5>
-        <p>
-          A Metadata Set represents metadata for some or all of the DCAT Classes and Properties as Metadata Attributes. The structure of a Metadata Set is defined by a Metadata Structure Definition (MSD). The MSD contains all of the information required to structure the content of a Metadata Set in terms of:
-        </p>
-        <p>For each Metadata Attribute:</p>
-        <ul>
-          <li>the Concept used (i.e. the DCAT-AP Class or Property);</li>
-          <li>the valid content (e.g. a Code List, text, URL, integer, no content etc.); and</li>
-          <li>child Metadata Attributes if a hierarchy is specified.</li>
-        </ul>
-        <p>
-          The MSD also specifies the type of object (class) to which the metadata pertains, such as an SDMX Dataflow. The identification of the actual instance (e.g., an actual Dataflow) is contained in the Metadata Set together with the content of the Metadata Attributes.
-        </p>
-        <p>
-          A schematic of the MSD is shown below.
-        </p>
-
-        <figure id="fig-24-schematic-msd">
-          <a href="html/appendices/annex-II-fig05.png"target="_blank">
-        <img src="html/appendices/annex-II-fig05.png"/>
-      </a>
-          <figcaption>Schematic diagram of the SDMX Metadata Structure Definition model</figcaption>
-        </figure>
-
-        <p>
-          A schematic representation of the Metadata Set is shown below.
-        </p>
-
-        <figure id="fig-25-schematic-metadata-set">
-          <a href="html/appendices/annex-II-fig06.png"target="_blank">
-        <img src="html/appendices/annex-II-fig06.png"/>
-      </a>
-          <figcaption>Schematic diagram of the SDMX Metadata Set</figcaption>
-        </figure>
-
-        <p>
-          The green boxes represent the content of the Metadata Set. The MSD is not a part of the Metadata Set but both the MSD and the Report Structure are identified in the Metadata Set. The Id of the Metadata Attribute is contained in the Reported Attribute thus enabling the structure and content of the Reported Attribute to be validated. The Metadata Target contains the Id of SDMX structural component to which the metadata pertains. In the example the target is the SDMX Category Scheme that represents the DCAT-AP Catalogue.
-        </p>
-      </section>
-
-      <section>
-        <h5>Example MSD</h5>
-        <p>
-          Note that this MSD is not finalised. At the moment is contains the Mandatory and Recommended properties of DCAT-AP, and the extensions added by StatDCAT-AP.
-        </p>
-
-        <figure id="fig-26-metadata-attributes-in-msd">
-          <a href="html/appendices/annex-II-fig07.png"target="_blank">
-        <img src="html/appendices/annex-II-fig07.png"/>
-      </a>
-          <figcaption>Metadata Attributes in the DCAT-AP MSD</figcaption>
-        </figure>
-
-        <p>
-          Each DCAT-AP class and StatDCAT-AP class are top level Metadata Attributes in the MSD. The properties of the class are the child Metadata Attributes. Additional hierarchies are defined where appropriate (e.g., in DCAT_DATASET the CONTACT_POINT has two child Metadata Attributes).
-        </p>
-        <p>
-          The Metadata Attributes representing the DCAT-AP classes are for grouping purposes which enable the transformation software to determine to which DCAT-AP class the metadata pertains. They have no content themselves but have child Metadata Attributes. The following picture shows some examples of the type of valid content that can be specified.
-        </p>
-
-        <figure id="fig-27-metadata-attribute-specification">
-          <a href="html/appendices/annex-II-fig08.png"target="_blank">
-        <img src="html/appendices/annex-II-fig08.png"/>
-      </a>
-          <figcaption>Example of Metadata Attribute Specification</figcaption>
-        </figure>
-
-        <p>
-          The examples above show:
-        </p>
-        <ol>
-          <li>DCAT_DISTRIBUTION is used for grouping purposes only and so no actual value is reported in a Metadata Set.</li>
-          <li>accessURL is mandatory if DCAT_DISTRIBUTION information is present; in this case its valid representation is XHTML.</li>
-          <li>Contact Point can occur many times; if this information is available CONTACT_PHONE is optional while CONTACT_EMAIL is mandatory.</li>
-        </ol>
-        <p>
-          Note that a code list may be specified as the valid representation, in which case the value of the reported attribute in the Metadata Set must be a code in the assigned code list. There is no example of this in the Figure 27 above.
-        </p>
-      </section>
-      
-      <section id="annex-II-example-metadata-report">
-        <h5>Example of Metadata Report</h5>
-        <p>
-          The following SDMX Metadata Set Report shows how the DCAT-AP metadata are represented in a Metadata Set structured according to the MSD.
-        </p>
-
-        <figure id="fig-28-catalogue-metadata">
-          <a href="html/appendices/annex-II-fig09.png"target="_blank">
-            <img src="html/appendices/annex-II-fig09.png"/>
-          </a>
-          <figcaption>SDMX catalogue metadata pertaining to the DCAT-AP Catalogue</figcaption>
-        </figure>
-
-        <figure id="fig-29-category-scheme-metadata">
-        <a href="html/appendices/annex-II-fig10.png"target="_blank">
-            <img src="html/appendices/annex-II-fig10.png"/>
-          </a>
-          <figcaption>SDMX category scheme metadata pertaining to the DCAT-AP Catalogue</figcaption>
-        </figure>
-
-        <figure id="fig-30-dataset-metadata">
-          <a href="html/appendices/annex-II-fig11.png"target="_blank">
-            <img src="html/appendices/annex-II-fig11.png"/>
-          </a>
-          <figcaption>SDMX dataset metadata pertaining to the DCAT-AP Catalogue including StatDCAT-AP extensions to the Dataset.</figcaption>
-        </figure>
-
-        <figure id="fig-31-distribution-metadata">
-          <a href="html/appendices/annex-II-fig12.png"target="_blank">
-            <img src="html/appendices/annex-II-fig12.png"/>
-          </a>
-          <figcaption>SDMX distribution metadata pertaining to the DCAT-AP Catalogue including StatDCAT-AP extensions to the Distribution</figcaption>
-        </figure>
-
-        <p>
-          It is possible to create a Metadata Set for any or all of the DCAT-AP classes to be supported by StatDCAT-AP. Therefore, an entire catalogue can be published including all its associated Datasets, Distributions, Category Schemes., and Agents. Alternatively, metadata may be added to an existing Catalogue incrementally.
-        </p>
-      </section>
-    </section>
-  </section>
-
-  <section id="annex-II-advantages-formats">
-  <h3>Advantages and disadvantages of the two transformation formats</h3>
-
-    <section id="annex-II-sdmx-structure-message">
-      <h4>SDMX Structure Message</h4>
-
-      <strong>Advantages</strong>
-      <ul>
-        <li>Familiar to organisations using SDMX</li>
-        <li>Can be generated easily from an SDMX Registry</li>
-      </ul>
-
-      <strong>Disadvantages</strong>
-      <ul>
-        <li>The XML can be complex and verbose</li>
-        <li>
-          Annotations cannot be
-          <ul>
-            <li>coded (representation is restricted to text and URL)</li>
-            <li>hierarchical (but there is a mechanism to achieve this)</li>
-            <li>validated by SDMX validators (e.g. check that Title is valid)</li>
-            <li>given mandatory and optional status (all Annotations are optional)</li>
-          </ul>
-        </li>
-        <li>Such messages could create unnecessary “noise” when exchanging structural metadata with other organisations if this is the source of the metadata in an SDMX Registry-compliant metadata source</li>
-      </ul>
-
-      <strong>However</strong>
-      <p>
-        It is possible to use the MSD for the Metadata Set option to validate that the content of the structural metadata is complete and that the Annotation metadata is correct (e.g. text representing a coded value can be validated against a code list) and that the correct hierarchy is built in DCAT-AP.
-      </p>
-    </section>
-
-    <section id="annex-II-sdmx-metadata-set-advantages">
-      <h4>SDMX Metadata Set</h4>
-
-      <strong>Advantages</strong>
-      <ul>
-        <li>Simple XML structure</li>
-        <li>
-          Attributes can be:
-          <ul>
-            <li>assigned any type of representation (e.g. coded, text, HTML, Boolean etc.);</li>
-            <li>hierarchical;</li>
-            <li>validated; and</li>
-            <li>assigned mandatory or optional usage status.</li>
-          </ul>
-        </li>
-        <li>The Metadata Set Report can reference any object that can be identified (e.g., Dataflow, Provision Agreement, Category Scheme)</li>
-        <li>Is separate from the structural metadata so does not affect the structural metadata components</li>
-        <li>If present, a Metadata Attribute can be “presentational”, just giving structure to child attributes</li>
-      </ul>
-
-      <strong>Disadvantages</strong>
-      <ul>
-        <li>Not always well understood by SDMX users (may result in some reluctance to use this mechanism)</li>
-        <li>Not widely used</li>
-      </ul>
-    </section>
-
-</section>
-
-<section id="annex-II-summary-2">
-  <h3>Summary</h3>
-  <p>
-    Whilst an organisation can choose to generate DCAT-AP directly from its own systems, having an intermediary Transformation Mechanism will be of benefit to some organisations. This will be particularly true for organisations already using SDMX.
-  </p>
-  <p>
-</section>
-
-</section>
   
-<section id="annex-III-sdmx-files" class="appendix">
-  <h2>SDMX FILES USED FOR THE EXAMPLES</h2>
+<section id="annex-II-sdmx-files" class="appendix">
+  <h2>SDMx FILES USED FOR THE EXAMPLES</h2>
 
-  <section id="annex-III-structural-metadata">
-    <h3>SDMX Structural Metadata</h3>
+  <section id="annex-II-structural-metadata">
+    <h3>SDMx Structural Metadata</h3>
 
     <p>
       In the following example, to avoid any ambiguity, instead of using keywords e.g DCAT-AP, URIs are used.
@@ -14976,7 +14716,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     </p>
 
     <details open>
-      <summary>SDMX Structure XML (full example)</summary>
+      <summary>SDMx Structure XML (full example)</summary>
       <pre class="xml">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;mes:Structure xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
 xmlns:xml="http://www.w3.org/XML/1998/namespace" 
@@ -14998,8 +14738,8 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
 
     <details open>
       <summary>DCAT Agent</summary>
-      <pre class="xml">&lt;str:AgencyScheme id="AGENCIES" urn="urn:sdmx:org.sdmx.infomodel.base.AgencyScheme=SDMX:AGENCIES(1.0)" isExternalReference="false" agencyID="SDMX" isFinal="false" version="1.0"&gt;
-    &lt;com:Name xml:lang="en"&gt;SDMX Agency Scheme&lt;/com:Name&gt;
+      <pre class="xml">&lt;str:AgencyScheme id="AGENCIES" urn="urn:sdmx:org.sdmx.infomodel.base.AgencyScheme=SDMx:AGENCIES(1.0)" isExternalReference="false" agencyID="SDMx" isFinal="false" version="1.0"&gt;
+    &lt;com:Name xml:lang="en"&gt;SDMx Agency Scheme&lt;/com:Name&gt;
     &lt;str:Agency id="ESTAT" urn="urn:sdmx:org.sdmx.infomodel.base.Agency=ESTAT"&gt;
         &lt;com:Name xml:lang="en"&gt;Eurostat&lt;/com:Name&gt;
         &lt;str:Contact&gt;
@@ -15069,12 +14809,14 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     &lt;str:Structure&gt;
         &lt;Ref id="CENS_01_NEISCO" package="datastructure" class="DataStructure" agencyID="ESTAT" version="1.0"/&gt;
     &lt;/str:Structure&gt;
-&lt;/str:Dataflow&gt;</pre>
+&lt;/str:Dataflow&gt;
+&lt;/str:Dataflows&gt;</pre>
     </details>
 
     <details open>
       <summary>DCAT Catalogue</summary>
-      <pre class="xml">&lt;str:CategoryScheme id="DCAT_CATALOGUE" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+      <pre class="xml">&lt;str:CategorySchemes&gt;
+      &lt;str:CategoryScheme id="DCAT_CATALOGUE" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
     &lt;com:Annotations&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#dataset&lt;/com:AnnotationTitle&gt;
@@ -15230,7 +14972,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
             &lt;/com:Annotation&gt;
         &lt;/com:Annotations&gt;
         &lt;com:Name xml:lang="en"&gt;Census by education and occupation&lt;/com:Name&gt;
-        &lt;com:Description&gt;xml:lang="en"&gt;Census by education and occupation,sex, age (5-year groups)&lt;/com:Description&gt;
+        &lt;com:Description xml:lang="en"&gt;Census by education and occupation, sex, age (5-year groups)&lt;/com:Description&gt;
         &lt;str:StructureUsage&gt;
             &lt;Ref id="cens_01neisco" package="datastructure" class="Dataflow" agencyID="ESTAT" version="1.0"/&gt;
         &lt;/str:StructureUsage&gt;
@@ -15244,19 +14986,19 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     </details>
   </section>
 
-  <section id="annex-III-metadata-set">
-    <h3>SDMX Metadata Set</h3>
+  <section id="annex-II-metadata-set">
+    <h3>SDMx Metadata Set</h3>
 
     <section>
         <h4>Content</h4>
         <p>
-        The section below describes the content of the Metadata Set, first in a synthetic view, followed by its SDMX-ML detailed representation.
+        The section below describes the content of the Metadata Set, first in a synthetic view, followed by its SDMx-ML detailed representation.
         </p>
 
         <p>Metadata Set - Start </p>
 
         <!-- PART 1: From start to the first image anchor -->
-        <pre class="xml">&lt;mes:MetadataSet structureRef="MDS2" setID="ba70fc24-f95b-4f0f-a2e2-658d993c2078"&gt;
+        <pre class="xml">&lt;mes:MetadataSet xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" structureRef="MDS2" setID="ba70fc24-f95b-4f0f-a2e2-658d993c2078"&gt;
     &lt;com:Name xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;DCAT_CATALOGUE_1&lt;/com:Name&gt;
     &lt;gen:Report id="StatDCAT_Report" xmlns:gen="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/metadata/generic"&gt;
         &lt;gen:Target id="CategorySchemeTARGET"&gt;
@@ -15272,8 +15014,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
             Followed by the Reported Attributes for the properties of the various DCAT-AP classes
         </p>
 
-        <a href="html/appendices/annex-III-fig01.png"target="_blank">
-        <img src="html/appendices/annex-III-fig01.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig01.png" target="_blank">
+        <img src="html/appendices/annex-II-fig01.png" alt="Overview of reported attributes">
         </a>
             <figcaption>Reported Attributes overview.</figcaption>
         </figure>
@@ -15284,7 +15027,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
     &lt;gen:AttributeSet&gt;
         &lt;gen:ReportedAttribute id="DATASET"&gt;
-            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
         &lt;/gen:ReportedAttribute&gt;
         &lt;gen:ReportedAttribute id="DATASET"&gt;
             &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:DF_HC58(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:DF_HC58(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
@@ -15303,8 +15046,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     &lt;/gen:AttributeSet&gt;
 &lt;/gen:ReportedAttribute&gt;</pre>
 
-        <a href="html/appendices/annex-III-fig02.png"target="_blank">
-        <img src="html/appendices/annex-III-fig02.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig02.png" target="_blank">
+        <img src="html/appendices/annex-II-fig02.png" alt="Catalogue theme and category scheme mapping">
         </a>
             <figcaption>Category Scheme mapping illustration (Catalogue theme).</figcaption>
         </figure>
@@ -15337,15 +15081,18 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
             &lt;gen:AttributeSet&gt;
                 &lt;gen:ReportedAttribute id="PREFERRED_LABEL" value="Energy"/&gt;
             &lt;/gen:AttributeSet&gt;
-        &lt;/gen:ReportedAttribute&gt;</pre>
+        &lt;/gen:ReportedAttribute&gt;
+    &lt;/gen:AttributeSet&gt;
+&lt;/gen:ReportedAttribute&gt;</pre>
 
         <p>
             And so on...
         </p>
         
         <!-- IMAGE 3 — after ENER preferred label + “And so on….” -->
-        <a href="html/appendices/annex-III-fig03.png"target="_blank">
-        <img src="html/appendices/annex-III-fig03.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig03.png" target="_blank">
+        <img src="html/appendices/annex-II-fig03.png" alt="Energy metadata attribute example">
         </a>
             <figcaption>ENERGY Metadata Attribute example.</figcaption>
         </figure>
@@ -15368,7 +15115,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;gen:ReportedAttribute id="KEYWORD" value="Census"/&gt;
         &lt;gen:ReportedAttribute id="DATASET_PUBLISHER" value="ESTAT"/&gt;
         &lt;gen:ReportedAttribute id="DATASET_THEME"&gt;
-            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="http://urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI"&gt;http://urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI"&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
         &lt;/gen:ReportedAttribute&gt;
         &lt;gen:ReportedAttribute id="NUM_SERIES" value="110259"/&gt;
         &lt;gen:ReportedAttribute id="STAT_MEASURE"&gt;
@@ -15378,8 +15125,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
 &lt;/gen:ReportedAttribute&gt;</pre>
 
         <!-- IMAGE 4 — after the STAT_MEASURE StructuredText (percentage URL) -->
-        <a href="html/appendices/annex-III-fig04.png"target="_blank">
-        <img src="html/appendices/annex-III-fig04.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig04.png "target="_blank">
+        <img src="html/appendices/annex-II-fig04.png" alt="Mapping from a statistical unit to its unit-of-measure URI">
         </a>
             <figcaption>Statistical unit measure mapping (example link to a unit measure URI).</figcaption>
         </figure>
@@ -15397,8 +15145,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
 &lt;/gen:ReportedAttribute&gt;</pre>
 
         <!-- IMAGE 5 — after DISTRIBUTION_FORMAT and DISTRIBUTION_LICENSE -->
-        <a href="html/appendices/annex-III-fig05.png"target="_blank">
-        <img src="html/appendices/annex-III-fig05.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig05.png" target="_blank">
+        <img src="html/appendices/annex-II-fig05.png" alt="Mapping of Distribution access URL, format and licence">
         </a>
             <figcaption>Distribution metadata mapping (accessURL, format, license).</figcaption>
         </figure>
@@ -15410,19 +15159,19 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;gen:ReportedAttribute id="AGENT_TYPE" value="Publisher"/&gt;
     &lt;/gen:AttributeSet&gt;
 &lt;/gen:ReportedAttribute&gt;
-End of Metadata Set
         &lt;/gen:AttributeSet&gt;
     &lt;/gen:Report&gt;
 &lt;/mes:MetadataSet&gt;</pre>
+<p>End of Metadata Set</p>
     </section>
   </section>
 </section>
 
 
-  <section id="annex-iv-rdf-examples" class="appendix">
+  <section id="annex-III-rdf-examples" class="appendix">
   <h2>EXAMPLES OF STATDCAT‑AP DESCRIPTIONS OF DATA CUBE DATASETS</h2>
 
-  <section id="annex-iv-example-1">
+  <section id="annex-III-example-1">
     <h3>RDF Example 1</h3>
     <p>Derived from <a href="https://www.w3.org/TR/vocab-data-cube/#full-example" target="_blank">https://www.w3.org/TR/vocab-data-cube/#full-example</a></p>
 
@@ -15442,12 +15191,14 @@ End of Metadata Set
 # -- Dataset --------------------------------------------
 
 eg:dataset-le3 a dcat:Dataset ;
+    # The title, description, publisher and issue date are copied from the source metadata.
     dct:title       "Life expectancy"@en ;
     dct:description "Life expectancy within Welsh Unitary authorities - extracted from Stats Wales"@en ;
     dct:publisher   eg:organization ;
     dct:issued      "2010-08-11"^^xsd:date ;
+    dcat:distribution eg:distribution-le3 ;
 
-# These four properties have been copied from the source metadata.
+
 
     dcat:theme
         theme:HEAL , # Health
@@ -15483,7 +15234,7 @@ eg:dataset-le3 a dcat:Dataset ;
 
 eg:distribution-le3 a dcat:Distribution ;
     dcat:accessURL  &lt;http://example.org/file.rdf&gt; ;
-    dct:format      &lt;http://publications.europa.eu/mdr/authority/file-type/RDF_TURTLE&gt; .
+    dct:format      &lt;http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE&gt; .
 
 # The format is not specified in the source metadata but added here for completeness.
 # The URI for Distribution is declared in the eg: namespace – this was not specified in the 
@@ -15498,14 +15249,14 @@ eg:distribution-le3 a dcat:Distribution ;
     </details>
   </section>
 
-  <section id="annex-iv-example-2">
+  <section id="annex-III-example-2">
     <h3>RDF Example 2</h3>
-    <p>Derived from <a href="https://digital-agenda-data.eu/datasets/digital_agenda_scoreboard_key_indicators/@@get_dataset_metadata" target="_blank">Digital Agenda Scoreboard Key Indicators metadata</a></p>
+    <p>Derived from <a href="https://digital-decade-desi.digital-strategy.ec.europa.eu/datasets/key-indicators/metadata" target="_blank">Digital Agenda Scoreboard Key Indicators metadata</a></p>
 
 <details open>
   <summary><strong>Show RDF Example 2</strong></summary>
 
-<pre class="turtle">@prefix adms:     &lt;http://www.w3.org/ns/adms#&gt; .
+<pre class="turtle">
 @prefix dad-prop: &lt;http://semantic.digital-agenda-data.eu/def/property/&gt; .
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
@@ -15517,7 +15268,6 @@ eg:distribution-le3 a dcat:Distribution ;
 @prefix ns29:     &lt;http://publications.europa.eu/resource/authority/country/&gt; .
 @prefix ns30:     &lt;http://semantic.digital-agenda-data.eu/dataset/digital-agenda-scoreboard-key-indicators/distribution/&gt; .
 @prefix ns31:     &lt;http://publications.europa.eu/resource/authority/data-theme/&gt; .
-@prefix ns33:     &lt;http://purl.org/adms/status/&gt; .
 @prefix ns35:     &lt;http://publications.europa.eu/resource/authority/frequency/&gt; .
 @prefix ns38:     &lt;http://publications.europa.eu/resource/authority/file-type/&gt; .
 @prefix ns39:     &lt;http://publications.europa.eu/resource/authority/distribution-type/&gt; .
@@ -15531,8 +15281,8 @@ eg:distribution-le3 a dcat:Distribution ;
 
 ns22:digital-agenda-scoreboard-key-indicators a dcat:Dataset ;
 
-    dct:title         "Digital Agenda Key Indicators" ;
-    dct:description   "European Commission services selected more than 100 indicators..." ;
+    dct:title         "Digital Agenda Key Indicators"@en ;
+    dct:description   "European Commission services selected more than 100 indicators..."@en ;
     dct:identifier    "digital-agenda-scoreboard-key-indicators" ;
     dct:issued        "2011-05-01T00:00:00Z"^^xsd:dateTime ;
     dct:modified      "2016-11-11T10:31:56+02:00"^^xsd:dateTime ;
@@ -15540,12 +15290,11 @@ ns22:digital-agenda-scoreboard-key-indicators a dcat:Dataset ;
     dct:language      ns27:ENG ;
     dct:accessRights  ns26:PUBLIC ;
     dct:spatial       ns29:TUR , ns29:NOR , ns29:ISL , ns29:EUR , ns29:CHE ;
-    dcat:keyword      "ebusiness" , "broadband" , "internet" , "ICT research" , "ecommerce" , "digital agenda" , "telecom market" , "ICT skills" , "information-society" ;
+    dcat:keyword      "ebusiness"@en , "broadband"@en , "internet"@en , "ICT research"@en , "ecommerce"@en , "digital agenda"@en , "telecom market"@en , "ICT skills"@en , "information-society"@en ;
     dcat:theme        ns31:SOCI , ns31:TECH , ns31:GOVE ;
-    dct:temporal      [ schema:startDate "2002-01-01+03:00"^^xsd:date ] ;
+    dct:temporal      [ a dct:PeriodOfTime ; dcat:startDate "2002-01-01+03:00"^^xsd:date ] ;
     dcat:distribution ns30:download ;
     dcat:distribution ns30:visualisation ;
-    adms:status       ns33:Completed ;
     dcat:landingPage  &lt;http://digital-agenda-data.eu/&gt; ;
 
 # Contact point
@@ -15584,7 +15333,6 @@ ns30:visualisation a dcat:Distribution ;
 
   </section>
 
-</section>
 </section>
 
  
@@ -18228,12 +17976,10 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
     This work was elaborated by a Working Group under SEMIC by Interoperable Europe and Eurostat.
     Interoperable Europe of the European Commission was represented by Anastasia Sofou.
     Eurostat was represented by Christine Laaboudi and Matthias Flohr.
-    Jakub Klímek, Oscar Monville, Bert Van Nuffelen and Anastasia Sofou were the editors of this specification.
+    Jakub Klímek, Oscar Monville, and Anastasia Sofou were the editors of this specification.
 </p>
 <p>
 Past and current contributors are :
-
-
 
 
 
@@ -18362,6 +18108,9 @@ Past and current contributors are :
 		, 
            
 	 	Willem Van Gemert
+		, 
+           
+	 	Bert Van Nuffelen
 		, 
            
 	 	Bert Van Nuffelen

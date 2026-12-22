@@ -1957,7 +1957,7 @@
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.documentation",
           "sh:class": "http://xmlns.com/foaf/0.1/Document",
           "sh:description": {
-            "en": "A page or document about this Data Service"
+            "en": "A page or document about this Data Service."
           },
           "sh:name": {
             "en": "documentation"
@@ -2064,7 +2064,7 @@
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/998ce689a5bcc3e2764ff84a05255e34d91e8102",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.documentation",
           "sh:description": {
-            "en": "A page or document about this Data Service"
+            "en": "A page or document about this Data Service."
           },
           "sh:name": {
             "en": "documentation"
@@ -2276,7 +2276,7 @@
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/016e621848f36eb558335ecb98b4b24cb2447d37",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.otheridentifier",
           "sh:description": {
-            "en": "A secondary identifier of the Dataset"
+            "en": "A secondary identifier of the Dataset."
           },
           "sh:name": {
             "en": "other identifier"
@@ -3117,7 +3117,7 @@
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.otheridentifier",
           "sh:class": "http://www.w3.org/ns/adms#Identifier",
           "sh:description": {
-            "en": "A secondary identifier of the Dataset"
+            "en": "A secondary identifier of the Dataset."
           },
           "sh:name": {
             "en": "other identifier"

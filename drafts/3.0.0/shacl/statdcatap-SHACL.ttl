@@ -646,7 +646,7 @@
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/68388ec47b77212d80036e8a02e9956f5ba0e0f5> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.documentation";
   shacl:class foaf:Document;
-  shacl:description "A page or document about this Data Service"@en;
+  shacl:description "A page or document about this Data Service."@en;
   shacl:name "documentation"@en;
   shacl:path foaf:page .
 
@@ -699,7 +699,7 @@
   shacl:path dcat:theme .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/998ce689a5bcc3e2764ff84a05255e34d91e8102> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.documentation";
-  shacl:description "A page or document about this Data Service"@en;
+  shacl:description "A page or document about this Data Service."@en;
   shacl:name "documentation"@en;
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path foaf:page .
@@ -1134,7 +1134,7 @@
   shacl:path dc:spatial .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/016e621848f36eb558335ecb98b4b24cb2447d37> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.otheridentifier";
-  shacl:description "A secondary identifier of the Dataset"@en;
+  shacl:description "A secondary identifier of the Dataset."@en;
   shacl:name "other identifier"@en;
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path <http://www.w3.org/ns/adms#identifier> .
@@ -1555,7 +1555,7 @@
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/9fe7c5889615d19dd4849fb66a5664fc016aa598> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.otheridentifier";
   shacl:class <http://www.w3.org/ns/adms#Identifier>;
-  shacl:description "A secondary identifier of the Dataset"@en;
+  shacl:description "A secondary identifier of the Dataset."@en;
   shacl:name "other identifier"@en;
   shacl:path <http://www.w3.org/ns/adms#identifier> .
 
