@@ -8,3 +8,4 @@ Since StatDCAT-AP 1.0.1, the following changes were done:
 3. added property: measure [#19](https://github.com/SEMICeu/StatDCAT-AP/issues/19)
 4. added property: data structure definition [#21](https://github.com/SEMICeu/StatDCAT-AP/issues/21)
 5. added class: Dataflow [#24](https://github.com/SEMICeu/StatDCAT-AP/issues/24)
+6. added property: validity period [#24](https://github.com/SEMICeu/StatDCAT-AP/issues/24)

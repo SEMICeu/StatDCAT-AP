@@ -10,17 +10,7 @@
     "en": "s1n",
     "nl": "s1n"
   },
-  "authors": [
-    {
-      "@type": "foaf:Person",
-      "affiliation": {
-        "foaf:name": "CUIT"
-      },
-      "foaf:firstName": "Jakub",
-      "foaf:lastName": "Klímek",
-      "foaf:mbox": "mailto:jakub@cuit.cz"
-    }
-  ],
+  "authors": [],
   "editors": [
     {
       "@type": "foaf:Person",
@@ -34,10 +24,19 @@
     {
       "@type": "foaf:Person",
       "affiliation": {
-        "foaf:name": "EC External"
+        "foaf:name": "DIGIT-EXT"
       },
       "foaf:firstName": "Anastasia",
       "foaf:lastName": "Sofou"
+    },
+    {
+      "@type": "foaf:Person",
+      "affiliation": {
+        "foaf:name": "CUIT"
+      },
+      "foaf:firstName": "Jakub",
+      "foaf:lastName": "Klímek",
+      "foaf:mbox": "mailto:jakub@cuit.cz"
     }
   ],
   "contributors": [
@@ -382,7 +381,7 @@
   "issued": "TODO",
   "navigation": {},
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
-  "publication-date": "2026-05-14",
+  "publication-date": "2026-12-23",
   "classes": [
     {
       "@id": "http://data.europa.eu/s1n/Dataflow",
@@ -400,6 +399,23 @@
   ],
   "externals": [],
   "properties": [
+    {
+      "@id": "http://data.europa.eu/s1n/validityPeriod",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "label": {
+        "en": "validity period"
+      },
+      "definition": {
+        "en": "Range of validity of a Dataflow."
+      },
+      "domain": [
+        "http://data.europa.eu/s1n/Dataflow"
+      ],
+      "range": [
+        "http://purl.org/dc/terms/PeriodOfTime"
+      ],
+      "generalization": []
+    },
     {
       "@id": "http://data.europa.eu/s1n/statUnitMeasure",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
