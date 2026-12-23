@@ -1798,7 +1798,7 @@
           "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic",
           "sh:description": {
-            "en": "A link to the Dataset, Data service or Catalog described in the record."
+            "en": "The Catalogued Resource described by the Catalogue Record."
           },
           "sh:name": {
             "en": "primary topic"
@@ -1850,7 +1850,7 @@
           "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic",
           "sh:description": {
-            "en": "A link to the Dataset, Data service or Catalog described in the record."
+            "en": "The Catalogued Resource described by the Catalogue Record."
           },
           "sh:minCount": "1",
           "sh:name": {
@@ -1943,7 +1943,7 @@
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic",
           "sh:class": "http://www.w3.org/ns/dcat#Resource",
           "sh:description": {
-            "en": "A link to the Dataset, Data service or Catalog described in the record."
+            "en": "The Catalogued Resource described by the Catalogue Record."
           },
           "sh:name": {
             "en": "primary topic"
@@ -2008,7 +2008,7 @@
           "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic",
           "sh:description": {
-            "en": "A link to the Dataset, Data service or Catalog described in the record."
+            "en": "The Catalogued Resource described by the Catalogue Record."
           },
           "sh:maxCount": "1",
           "sh:name": {
@@ -2766,7 +2766,7 @@
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/3dfdb1b86e9476a9694997fc76c47085161b750c",
           "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.qualityannotation",
-          "sh:class": "http://www.w3.org/ns/oa#Annotation",
+          "sh:class": "http://www.w3.org/ns/dqv#QualityAnnotation",
           "sh:description": {
             "en": "A statement related to quality of the Dataset, including rating, quality certificate, feedback that can be associated to the Dataset."
           },
@@ -4968,12 +4968,12 @@
       "sh:targetClass": "http://www.w3.org/ns/locn#Geometry"
     },
     {
-      "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#oa:AnnotationShape",
+      "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dqv:QualityAnnotationShape",
       "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
-      "sh:targetClass": "http://www.w3.org/ns/oa#Annotation"
+      "sh:targetClass": "http://www.w3.org/ns/dqv#QualityAnnotation"
     },
     {
       "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#odrl:PolicyShape",

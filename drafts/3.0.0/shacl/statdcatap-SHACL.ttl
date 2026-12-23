@@ -1,7 +1,6 @@
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix oa: <http://www.w3.org/ns/oa#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -116,7 +115,7 @@
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogRecordShape/387c76a64757677cc2b899f0c4a20803263a0449> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic>;
-  shacl:description "A link to the Dataset, Data service or Catalog described in the record."@en;
+  shacl:description "The Catalogued Resource described by the Catalogue Record."@en;
   shacl:name "primary topic"@en;
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path foaf:primaryTopic .
@@ -144,7 +143,7 @@
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogRecordShape/65eafe0643a998b84fc2d253de401f9ad8355770> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic>;
-  shacl:description "A link to the Dataset, Data service or Catalog described in the record."@en;
+  shacl:description "The Catalogued Resource described by the Catalogue Record."@en;
   shacl:minCount 1;
   shacl:name "primary topic"@en;
   shacl:path foaf:primaryTopic .
@@ -195,7 +194,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogRecordShape/c65d45ed7195ead5f643ec8c8afd29c6dd9662bf> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic>;
   shacl:class dcat:Resource;
-  shacl:description "A link to the Dataset, Data service or Catalog described in the record."@en;
+  shacl:description "The Catalogued Resource described by the Catalogue Record."@en;
   shacl:name "primary topic"@en;
   shacl:path foaf:primaryTopic .
 
@@ -230,7 +229,7 @@
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogRecordShape/edc684c84677aa4924b66988491caddda1a1e68b> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.primarytopic>;
-  shacl:description "A link to the Dataset, Data service or Catalog described in the record."@en;
+  shacl:description "The Catalogued Resource described by the Catalogue Record."@en;
   shacl:maxCount 1;
   shacl:name "primary topic"@en;
   shacl:path foaf:primaryTopic .
@@ -1385,7 +1384,7 @@
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/3dfdb1b86e9476a9694997fc76c47085161b750c> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.qualityannotation>;
-  shacl:class oa:Annotation;
+  shacl:class <http://www.w3.org/ns/dqv#QualityAnnotation>;
   shacl:description "A statement related to quality of the Dataset, including rating, quality certificate, feedback that can be associated to the Dataset."@en;
   shacl:name "quality annotation"@en;
   shacl:path <http://www.w3.org/ns/dqv#hasQualityAnnotation> .
@@ -2691,10 +2690,10 @@
   shacl:closed false;
   shacl:targetClass <http://www.w3.org/ns/locn#Geometry> .
 
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#oa:AnnotationShape> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
+<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dqv:QualityAnnotationShape> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   a shacl:NodeShape;
   shacl:closed false;
-  shacl:targetClass oa:Annotation .
+  shacl:targetClass <http://www.w3.org/ns/dqv#QualityAnnotation> .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#odrl:PolicyShape> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   a shacl:NodeShape;
