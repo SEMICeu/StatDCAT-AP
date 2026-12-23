@@ -13089,7 +13089,7 @@ The tables below show the usage of the codelists with the expected qualification
 <table id="table-cv" class="simple">
 	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
 	<tbody>
-		<tr><td>dcat:theme</td><td><a href="#Dataflow">Dataflow</a>, <a href="#Dataset">Dataset</a>, <a href="#DataService">Data Service</a> </td><td><a href="http://publications.europa.eu/resource/authority/data-theme">Data Theme Vocabulary</a></td><td>The values to be used for this property are the URIs of the concepts in the vocabulary.</td></tr>
+		<tr><td>dcat:theme</td><td><a href="#DatasetSeries">Dataset Series</a>, <a href="#Dataset">Dataset</a>, <a href="#DataService">Data Service</a> </td><td><a href="http://publications.europa.eu/resource/authority/data-theme">Data Theme Vocabulary</a></td><td>The values to be used for this property are the URIs of the concepts in the vocabulary.</td></tr>
 	</tbody>
 </table>
 
@@ -13311,7 +13311,7 @@ How multilingual information is handled in systems, for example in indexing and 
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
 
-&lt;http://data.europa.eu/88u/datasetseries/fsi_emp_a&gt;
+&lt;http://data.europa.eu/88u/datasetseries/lfsi_emp_a&gt;
     a dcat:DatasetSeries ;
     dct:title "Employment and activity - LFS adjusted series - annual data"@en ;
     dct:publisher &lt;http://publications.europa.eu/resource/authority/corporate-body/ESTAT&gt; ;
@@ -13534,7 +13534,7 @@ How multilingual information is handled in systems, for example in indexing and 
             <tr>
                 <td><a href="http://www.w3.org/ns/csvw#url">url</a></td>
                 <td>IRI</td>
-                <td>0..1</td>
+                <td>1</td>
                 <td>The URL of the CSV file to which this table refers.</td>
                 <td>Should point to the downloadable CSV file that this CSVW description documents. For Eurostat datasets, this is typically the downloadURL of the dcat:Distribution.</td>
             </tr>
@@ -13596,7 +13596,7 @@ How multilingual information is handled in systems, for example in indexing and 
 
         <pre class="json">{
     "@context": [
-        "https://www.w3.org/ns/csvw.jsonld",
+        "https://www.w3.org/ns/csvw",
         {
         "@language": "en",
         "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
@@ -13698,7 +13698,7 @@ How multilingual information is handled in systems, for example in indexing and 
 
         <pre class="json">{
   "@context": [
-        "https://www.w3.org/ns/csvw.jsonld",
+        "https://www.w3.org/ns/csvw",
         {
         "@language": "en",
         "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
@@ -13706,7 +13706,7 @@ How multilingual information is handled in systems, for example in indexing and 
     ],
   "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
   "@type": "Table",
-  "url": {"@id": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV"},
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV",
   "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
   "dcat:keyword": [ "artificial intelligence", "enterprises", "ICT" ],
   "http://data.europa.eu/s1n/dimension": [
@@ -14757,7 +14757,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt;http://www.w3.org/ns/dcat#distribution&lt;/com:AnnotationTitle&gt;
             &lt;com:AnnotationType&gt; http://data.europa.eu/s1n&lt;/com:AnnotationType&gt;
-            &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-  NEISCO(1.0)&lt;/com:AnnotationURL&gt;
+            &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)&lt;/com:AnnotationURL&gt;
         &lt;/com:Annotation&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
@@ -14776,7 +14776,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;/com:Annotation&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#theme&lt;/com:AnnotationTitle&gt;
-            &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;     &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOC&lt;/com:AnnotationURL&gt;
+            &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;     &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&lt;/com:AnnotationURL&gt;
         &lt;/com:Annotation&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt;statdcatap:numSeries&lt;/com:AnnotationTitle&gt;
@@ -14958,7 +14958,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     &lt;str:ProvisionAgreement id="ESTAT-NEISCO" urn="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
         &lt;com:Annotations&gt;
             &lt;com:Annotation&gt;
-                &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#license&lt;/com:AnnotationTitle&gt;
+                &lt;com:AnnotationTitle&gt; http://purl.org/dc/terms/license&lt;/com:AnnotationTitle&gt;
                 &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
                 &lt;com:AnnotationText&gt;Free to use provided Eurostat is acknowledged as the source&lt;/com:AnnotationText&gt;
             &lt;/com:Annotation&gt;
@@ -15105,7 +15105,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
             &lt;/gen:AttributeSet&gt;
         &lt;/gen:ReportedAttribute&gt;
         &lt;gen:ReportedAttribute id="DISTRIBUTION"&gt;
-            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
         &lt;/gen:ReportedAttribute&gt;
         &lt;gen:ReportedAttribute id="KEYWORD" value="Population"/&gt;
         &lt;gen:ReportedAttribute id="KEYWORD" value="Austria"/&gt;
@@ -15130,7 +15130,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         </figure>
 
         <pre class="xml">&lt;gen:ReportedAttribute id="DCAT_DISTRIBUTION"&gt;
-    &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+    &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
     &lt;gen:AttributeSet&gt;
         &lt;gen:ReportedAttribute id="ACCESS_URL"&gt;
             &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="http://localhost:8080/FusionRegistry/ws/rest"&gt;http://localhost:8080/FusionRegistry/ws/rest&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
@@ -17942,7 +17942,7 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
    
   <h3>Deprecated properties and classes</h3>
 <p>
-    The following URIs used in StatDCAT-AP release 1.0.1 for properties have been deprecated in DCAT-AP 3.0 [[vocab-dcat-3]] in favor for the URIs within the DCAT namespace.
+    The following URIs used in StatDCAT-AP release 1.0.1 for properties have been deprecated in DCAT-AP 3.0 [[DCAT-AP-3]] in favour for the URIs within the DCAT namespace.
 </p>
 <ul>
     <li><code>dct:hasVersion</code> is replaced by <code>dcat:hasVersion</code>.</li>
@@ -18106,10 +18106,7 @@ Past and current contributors are :
            
 	 	Willem Van Gemert
 		, 
-           
-	 	Bert Van Nuffelen
-		, 
-           
+                      
 	 	Bert Van Nuffelen
 		, 
            
