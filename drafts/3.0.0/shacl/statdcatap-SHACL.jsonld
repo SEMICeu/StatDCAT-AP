@@ -2100,7 +2100,7 @@
           "sh:name": {
             "en": "endpoint URL"
           },
-          "sh:nodeKind": "sh:BlankNodeOrIRI",
+          "sh:nodeKind": "sh:IRI",
           "sh:path": "http://www.w3.org/ns/dcat#endpointURL"
         },
         {
@@ -2375,19 +2375,6 @@
             "en": "licence"
           },
           "sh:path": "http://purl.org/dc/terms/license"
-        },
-        {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dc08f4dca4377fade57f89454e3fa06a8389d314",
-          "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.endpointdescription",
-          "sh:class": "http://www.w3.org/2000/01/rdf-schema#Resource",
-          "sh:description": {
-            "en": "A description of the services available via the end-points, including their operations, parameters etc."
-          },
-          "sh:name": {
-            "en": "endpoint description"
-          },
-          "sh:path": "http://www.w3.org/ns/dcat#endpointDescription"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dede6a68a95ac0f43ca88def472d8fc001f86ebe",
@@ -2839,19 +2826,6 @@
           },
           "sh:nodeKind": "sh:Literal",
           "sh:path": "http://www.w3.org/ns/dcat#spatialResolutionInMeters"
-        },
-        {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4918ff7a6c1c4b0eea6403dca4b992b87ee1f4ab",
-          "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.relatedresource",
-          "sh:class": "http://www.w3.org/2000/01/rdf-schema#Resource",
-          "sh:description": {
-            "en": "A related resource."
-          },
-          "sh:name": {
-            "en": "related resource"
-          },
-          "sh:path": "http://purl.org/dc/terms/relation"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4923bee6acbe82452cb8b78283b295b039834e42",
@@ -3309,19 +3283,6 @@
           },
           "sh:nodeKind": "sh:BlankNodeOrIRI",
           "sh:path": "http://purl.org/dc/terms/spatial"
-        },
-        {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/95c69c99a1e3ade043911b51b942f206dea0e68d",
-          "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.isreferencedby",
-          "sh:class": "http://www.w3.org/2000/01/rdf-schema#Resource",
-          "sh:description": {
-            "en": "A related resource, such as a publication, that references, cites, or otherwise points to the dataset."
-          },
-          "sh:name": {
-            "en": "is referenced by"
-          },
-          "sh:path": "http://purl.org/dc/terms/isReferencedBy"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/9678e29dc284ba14312bf01cd0a581b960b77a08",
@@ -4276,7 +4237,7 @@
           "sh:name": {
             "en": "download URL"
           },
-          "sh:nodeKind": "sh:BlankNodeOrIRI",
+          "sh:nodeKind": "sh:IRI",
           "sh:path": "http://www.w3.org/ns/dcat#downloadURL"
         },
         {
@@ -4317,19 +4278,6 @@
             "en": "status"
           },
           "sh:path": "http://www.w3.org/ns/adms#status"
-        },
-        {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/322371a77364a50f049d46180f6192532eea26dc",
-          "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.type",
-          "sh:class": "http://www.w3.org/2000/01/rdf-schema#Resource",
-          "sh:description": {
-            "en": "Type of the Distribution."
-          },
-          "sh:name": {
-            "en": "type"
-          },
-          "sh:path": "http://purl.org/dc/terms/type"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/36b68d0f06c0eacbbddd0d2891379c6d005dc861",
@@ -4681,7 +4629,7 @@
           "sh:name": {
             "en": "access URL"
           },
-          "sh:nodeKind": "sh:BlankNodeOrIRI",
+          "sh:nodeKind": "sh:IRI",
           "sh:path": "http://www.w3.org/ns/dcat#accessURL"
         },
         {
@@ -4978,19 +4926,6 @@
             "en": "had role"
           },
           "sh:path": "http://www.w3.org/ns/dcat#hadRole"
-        },
-        {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/b7aa98e1befa5130659568aa62e7f38575dc17c1",
-          "rdfs:isDefinedBy": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Relationship.relation",
-          "sh:class": "http://www.w3.org/2000/01/rdf-schema#Resource",
-          "sh:description": {
-            "en": "A resource related to the source resource."
-          },
-          "sh:name": {
-            "en": "relation"
-          },
-          "sh:path": "http://purl.org/dc/terms/relation"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/d171b3a7f68dcad152dc11b8200997a366513e00",

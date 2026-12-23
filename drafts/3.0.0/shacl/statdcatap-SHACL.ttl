@@ -616,7 +616,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/ca2bd10c893237fa342edb75240b08731acda92f>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/d5d74574f70f9a979535f3624608f88180dd0c97>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dbcf2adef675735c48b532392359af27af5e8b71>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dc08f4dca4377fade57f89454e3fa06a8389d314>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dede6a68a95ac0f43ca88def472d8fc001f86ebe>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/f30149ffb6ec9d00dd5866b052105729fa27d02a>,
@@ -663,7 +662,7 @@
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.endpointURL>;
   shacl:description "The root location or primary endpoint of the service (an IRI)."@en;
   shacl:name "endpoint URL"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:endpointURL .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/5bc739112726cd993c279f81380611cafc3a9857> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
@@ -812,13 +811,6 @@
   shacl:description "A licence under which the Data service is made available."@en;
   shacl:name "licence"@en;
   shacl:path dct:license .
-
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dc08f4dca4377fade57f89454e3fa06a8389d314> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
-  rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.endpointdescription>;
-  shacl:class rdfs:Resource;
-  shacl:description "A description of the services available via the end-points, including their operations, parameters etc."@en;
-  shacl:name "endpoint description"@en;
-  shacl:path dcat:endpointDescription .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dede6a68a95ac0f43ca88def472d8fc001f86ebe> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.theme>;
@@ -1158,7 +1150,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/41f263bb74ca0c94c6c7a50c981cace98f35802d>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/42110293925ce8bdb81f82dee95d1f78b2fca91c>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/46a60c7d3d828d3006937a12f82c1958b94e6f76>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4918ff7a6c1c4b0eea6403dca4b992b87ee1f4ab>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4923bee6acbe82452cb8b78283b295b039834e42>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/495a2bdea22c8a156f1a7926737cdf33529871fd>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4be37093e4c3ba0d5b5a18ef6b97778d6d689392>,
@@ -1194,7 +1185,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/8f61614144aa7bca188b24f5976593dc08aad0e6>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/93f73e69bb03d2928fcf758a253ef316becdf9b9>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/95015004529c652bcb276060d84ed7423c4a9b08>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/95c69c99a1e3ade043911b51b942f206dea0e68d>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/9678e29dc284ba14312bf01cd0a581b960b77a08>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/998ce689a5bcc3e2764ff84a05255e34d91e8102>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/9adf9f5890592909cf3e67021ae7ab4f895a7745>,
@@ -1427,13 +1417,6 @@
   shacl:name "spatial resolution"@en;
   shacl:nodeKind shacl:Literal;
   shacl:path dcat:spatialResolutionInMeters .
-
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4918ff7a6c1c4b0eea6403dca4b992b87ee1f4ab> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
-  rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.relatedresource>;
-  shacl:class rdfs:Resource;
-  shacl:description "A related resource."@en;
-  shacl:name "related resource"@en;
-  shacl:path dct:relation .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4923bee6acbe82452cb8b78283b295b039834e42> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.numberofdataseries>;
@@ -1682,13 +1665,6 @@
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path dct:spatial .
 
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/95c69c99a1e3ade043911b51b942f206dea0e68d> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
-  rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.isreferencedby>;
-  shacl:class rdfs:Resource;
-  shacl:description "A related resource, such as a publication, that references, cites, or otherwise points to the dataset."@en;
-  shacl:name "is referenced by"@en;
-  shacl:path dct:isReferencedBy .
-
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/9678e29dc284ba14312bf01cd0a581b960b77a08> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.theme>;
   shacl:description "A category of the Dataset."@en;
@@ -1902,7 +1878,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/2961dd5b80e9c0f6242da8cf9eea53ad610d7602>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/29ba27566ab1f32c8bb73f3492436d4bd868d3d2>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/2bc917d85a4ffccfa9de4268bf84b517c322ce2c>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/322371a77364a50f049d46180f6192532eea26dc>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/36b68d0f06c0eacbbddd0d2891379c6d005dc861>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/39da16eecfc16996eed6a010f4203cdcec7c388d>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/3c1ab2e1170c5050c8b7742e97810027ddc104b1>,
@@ -2024,7 +1999,7 @@
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.downloadURL>;
   shacl:description "A URL that is a direct link to a downloadable file in a given format."@en;
   shacl:name "download URL"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:downloadURL .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/2961dd5b80e9c0f6242da8cf9eea53ad610d7602> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
@@ -2047,13 +2022,6 @@
   shacl:maxCount 1;
   shacl:name "status"@en;
   shacl:path <http://www.w3.org/ns/adms#status> .
-
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/322371a77364a50f049d46180f6192532eea26dc> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
-  rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.type>;
-  shacl:class rdfs:Resource;
-  shacl:description "Type of the Distribution."@en;
-  shacl:name "type"@en;
-  shacl:path dct:type .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/36b68d0f06c0eacbbddd0d2891379c6d005dc861> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.haspolicy>;
@@ -2243,7 +2211,7 @@
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.accessURL>;
   shacl:description "A URL that gives access to a Distribution of the Dataset."@en;
   shacl:name "access URL"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:accessURL .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/b2f42c75fb59c422a82295439935cb6f63277c0b> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
@@ -2379,7 +2347,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/5945770a55865eb52bf4cbcac7847889d16a2926>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/a64a849abcc67d2a79ccfbbc89f318fab6543c88>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/a7737e15de2cea53610b34ef78cab0c2c9695a83>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/b7aa98e1befa5130659568aa62e7f38575dc17c1>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/d171b3a7f68dcad152dc11b8200997a366513e00>;
   shacl:targetClass dcat:Relationship .
 
@@ -2410,13 +2377,6 @@
   shacl:description "A function of an entity or agent with respect to another entity or resource."@en;
   shacl:name "had role"@en;
   shacl:path dcat:hadRole .
-
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/b7aa98e1befa5130659568aa62e7f38575dc17c1> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
-  rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Relationship.relation>;
-  shacl:class rdfs:Resource;
-  shacl:description "A resource related to the source resource."@en;
-  shacl:name "relation"@en;
-  shacl:path dct:relation .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:RelationshipShape/d171b3a7f68dcad152dc11b8200997a366513e00> rdfs:isDefinedBy <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0>;
   rdfs:seeAlso <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Relationship.hadrole>;
