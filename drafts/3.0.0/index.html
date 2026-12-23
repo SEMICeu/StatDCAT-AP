@@ -549,7 +549,7 @@ The following webinars have been held for the creation of this release
         </li>
     </ul>
     <p>
-        For the properties listed in the table in section [[[#controlled-vocs]]], the associated controlled vocabularies MUST be used. Additional controlled vocabularies MAY be used.
+        The application of the controlled vocabularies is described in section [[[#controlled-vocs]]].
         In addition to the mandatory properties, any of the recommended and optional properties defined in section [[[#quick-reference]]] MAY be provided.
     </p>
 
@@ -13067,7 +13067,7 @@ The tables below show the usage of the codelists with the expected qualification
 
 <h4>Properties with controlled vocabularies that MUST be used for the listed properties</h4>
 
-<table id="table-cv" class="simple">
+<table id="table-cv-must" class="simple">
 	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
 	<tbody>
 		<tr><td>dcat:mediaType</td><td><a href="#Distribution">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td></td></tr>
@@ -13086,7 +13086,7 @@ The tables below show the usage of the codelists with the expected qualification
 </table>
 <h4>Properties with AT LEAST 1 value from the controlled vocabularies</h4>
 
-<table id="table-cv" class="simple">
+<table id="table-cv-at-least-one" class="simple">
 	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
 	<tbody>
 		<tr><td>dcat:theme</td><td><a href="#DatasetSeries">Dataset Series</a>, <a href="#Dataset">Dataset</a>, <a href="#DataService">Data Service</a> </td><td><a href="http://publications.europa.eu/resource/authority/data-theme">Data Theme Vocabulary</a></td><td>The values to be used for this property are the URIs of the concepts in the vocabulary.</td></tr>
@@ -13094,7 +13094,7 @@ The tables below show the usage of the codelists with the expected qualification
 </table>
 
 <h4>Properties with a RECOMMENDED use of controlled vocabularies</h4>
-<table id="table-cv" class="simple">
+<table id="table-cv-recommended" class="simple">
 	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
 	<tbody>
 		<tr><td>dct:type</td><td><a href="#Agent">Agent</a></td><td><a href="http://purl.org/adms/publishertype/1.0">ADMS publisher type</a> vocabulary</td><td> The list of terms in the ADMS publisher type vocabulary is included in the ADMS specification</td></tr>
@@ -13104,7 +13104,7 @@ The tables below show the usage of the codelists with the expected qualification
 </table>
 
 <h4>Properties with a MAY use of controlled vocabularies</h4>
-<table id="table-cv" class="simple">
+<table id="table-cv-may" class="simple">
 	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
 	<tbody>
 		<tr><td>dct:publisher</td><td><a href="#Catalogue">Catalogue</a>, <a href="#Dataset">Dataset</a>, <a href="#DatasetSeries">Dataset Series</a>, <a href="#DataService">Data Service</a></td><td><a href="http://publications.europa.eu/resource/authority/corporate-body">EU Vocabularies Corporate bodies Named Authority List</a></td><td>The Corporate bodies NAL must be used for European institutions and a small set of international organisations. In case of other types of organisations, national, regional or local vocabularies should be used.</td></tr>
@@ -13114,7 +13114,7 @@ The tables below show the usage of the codelists with the expected qualification
 </table>
 
 <h3>Other controlled vocabularies</h3>
-In addition to the proposed common controlled vocabularies, which are mandatory to ensure minimal interoperability, implementers are encouraged to publish and to use further region or domain-specific vocabularies that are available online. While those may not be recognised by general implementations of the application profile, they may serve to increase interoperability across applications in the same region or domain. Examples are the full set of concepts in <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/eurovoc">EuroVoc</a>, <a href="https://dspacecris.eurocris.org/">the CERIF standard vocabularies</a>, <a href="http://www.oclc.org/content/dam/oclc/dewey/versions/print/intro.pdf">the Dewey Decimal Classification</a> and numerous other schemes.
+In addition to the proposed common controlled vocabularies, implementers are encouraged to publish and to use further region or domain-specific vocabularies that are available online. While those may not be recognised by general implementations of the application profile, they may serve to increase interoperability across applications in the same region or domain. Examples are the full set of concepts in <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/eurovoc">EuroVoc</a>, <a href="https://dspacecris.eurocris.org/">the CERIF standard vocabularies</a>, <a href="https://www.oclc.org/content/dam/oclc/dewey/versions/print/intro.pdf">the Dewey Decimal Classification</a> and numerous other schemes.
 
 </section>
   <section class="informative">
