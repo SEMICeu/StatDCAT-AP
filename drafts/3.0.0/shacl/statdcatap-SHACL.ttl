@@ -30,6 +30,7 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#ChecksumAlgorithmShape>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#rdfs:LiteralShape>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralShape>,
+    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#rdfs:ResourceShape>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#xsd:dateTimeShape>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#xsd:decimalShape>,
@@ -66,6 +67,9 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralShape> a shacl:NodeShape;
   shacl:closed false;
   shacl:targetClass rdfs:Literal .
+
+<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape> a shacl:NodeShape;
+  shacl:or ( [ shacl:datatype xsd:gYear ] [ shacl:datatype xsd:gYearMonth ] [ shacl:datatype xsd:date ] [ shacl:datatype xsd:dateTime ] ) .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TimeInstantShape> a shacl:NodeShape;
   shacl:closed false;
@@ -178,6 +182,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogRecordShape/6b7242b6b89977700c05e4875131fbb975c4235e> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.modificationdate";
   shacl:description "The most recent date on which the Catalogue entry was changed or modified."@en;
   shacl:name "modification date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:modified .
 
@@ -226,6 +231,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogRecordShape/d4c0539354cbf13f62e53a5a69e3f2b0e384f727> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#CatalogueRecord.listingdate";
   shacl:description "The date on which the description of the Resource was included in the Catalogue."@en;
   shacl:name "listing date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:issued .
 
@@ -351,6 +357,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogShape/4be37093e4c3ba0d5b5a18ef6b97778d6d689392> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Catalogue.releasedate";
   shacl:description "The date of formal issuance (e.g., publication) of the Catalogue."@en;
   shacl:name "release date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:issued .
 
@@ -369,6 +376,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:CatalogShape/6b7242b6b89977700c05e4875131fbb975c4235e> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Catalogue.modificationdate";
   shacl:description "The most recent date on which the Catalogue was modified."@en;
   shacl:name "modification date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:modified .
 
@@ -583,7 +591,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dbcf2adef675735c48b532392359af27af5e8b71>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dc08f4dca4377fade57f89454e3fa06a8389d314>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/dede6a68a95ac0f43ca88def472d8fc001f86ebe>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/eb3ac4e4fdde2e2588a9502c5956060a18c5c99f>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/f30149ffb6ec9d00dd5866b052105729fa27d02a>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/f8b02efd063b8089b72ce9677a1e4a3488eeb9a9>,
@@ -764,12 +771,6 @@
   shacl:name "theme"@en;
   shacl:path dcat:theme .
 
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/eb3ac4e4fdde2e2588a9502c5956060a18c5c99f> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.endpointURL";
-  shacl:class rdfs:Resource;
-  shacl:description "The root location or primary endpoint of the service (an IRI)."@en;
-  shacl:name "endpoint URL"@en;
-  shacl:path dcat:endpointURL .
-
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DataServiceShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DataService.accessrights";
   shacl:class dct:RightsStatement;
   shacl:description "Information regarding access or restrictions based on privacy, security, or other policies."@en;
@@ -870,6 +871,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetSeriesShape/4be37093e4c3ba0d5b5a18ef6b97778d6d689392> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DatasetSeries.releasedate";
   shacl:description "The date of formal issuance (e.g., publication) of the Dataset Series."@en;
   shacl:name "release date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:issued .
 
@@ -906,6 +908,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetSeriesShape/6b7242b6b89977700c05e4875131fbb975c4235e> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#DatasetSeries.modificationdate";
   shacl:description "The most recent date on which the Dataset Series was changed or modified."@en;
   shacl:name "modification date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:modified .
 
@@ -1322,6 +1325,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/4be37093e4c3ba0d5b5a18ef6b97778d6d689392> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.releasedate";
   shacl:description "The date of formal issuance (e.g., publication) of the Dataset."@en;
   shacl:name "release date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:issued .
 
@@ -1406,6 +1410,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DatasetShape/6b7242b6b89977700c05e4875131fbb975c4235e> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataset.modificationdate";
   shacl:description "The most recent date on which the Dataset was changed or modified."@en;
   shacl:name "modification date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:modified .
 
@@ -1718,7 +1723,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/4f381639bb6e021939f65b4f41409d1edaeade9b>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/59cbd395c4b9167c030b3fd61001eeeee5034346>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/6311ab0f528a12e90a9d4be09bdec4ff36578b32>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/653804840386e33525b3d39d205c174780be414b>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/68388ec47b77212d80036e8a02e9956f5ba0e0f5>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/69c8fdb6db25c5ad1f8a47366c19adb834924ae0>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/6b7242b6b89977700c05e4875131fbb975c4235e>,
@@ -1735,7 +1739,6 @@
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/9a496b0d6c38eb05e46fa6c5ad11981f19fbbce4>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/9e9d878c1c354206edc1d411f33c82d4d01e5a8f>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/9eaae476a881de13b9430537ace6e70da7327dbd>,
-    <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/a07d6e7a0a1790b89a1ce7ff602cbbd9ea835282>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/a490981ff58636ec8601ca500e67bd9c575eaed9>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/b2f42c75fb59c422a82295439935cb6f63277c0b>,
     <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/b362d2bdbbe8ba1c689e5554cca2bcbd295546de>,
@@ -1886,6 +1889,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/4be37093e4c3ba0d5b5a18ef6b97778d6d689392> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.releasedate";
   shacl:description "The date of formal issuance (e.g., publication) of the Distribution."@en;
   shacl:name "release date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:issued .
 
@@ -1907,12 +1911,6 @@
   shacl:name "checksum"@en;
   shacl:path <http://spdx.org/rdf/terms#checksum> .
 
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/653804840386e33525b3d39d205c174780be414b> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.accessURL";
-  shacl:class rdfs:Resource;
-  shacl:description "A URL that gives access to a Distribution of the Dataset."@en;
-  shacl:name "access URL"@en;
-  shacl:path dcat:accessURL .
-
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/68388ec47b77212d80036e8a02e9956f5ba0e0f5> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.documentation";
   shacl:class foaf:Document;
   shacl:description "A page or document about this Distribution."@en;
@@ -1928,6 +1926,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/6b7242b6b89977700c05e4875131fbb975c4235e> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.modificationdate";
   shacl:description "The most recent date on which the Distribution was changed or modified."@en;
   shacl:name "modification date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dct:modified .
 
@@ -2008,12 +2007,6 @@
   shacl:maxCount 1;
   shacl:name "licence"@en;
   shacl:path dct:license .
-
-<https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/a07d6e7a0a1790b89a1ce7ff602cbbd9ea835282> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.downloadURL";
-  shacl:class rdfs:Resource;
-  shacl:description "A URL that is a direct link to a downloadable file in a given format."@en;
-  shacl:name "download URL"@en;
-  shacl:path dcat:downloadURL .
 
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/a490981ff58636ec8601ca500e67bd9c575eaed9> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Distribution.accessURL";
   shacl:description "A URL that gives access to a Distribution of the Dataset."@en;
@@ -2305,6 +2298,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dct:PeriodOfTimeShape/59fdfa4abfd9413716ffbdf9a27b9fdbf23d7772> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#PeriodofTime.startdate";
   shacl:description "The start of the period."@en;
   shacl:name "start date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dcat:startDate .
 
@@ -2329,6 +2323,7 @@
 <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dct:PeriodOfTimeShape/de859f6cb226ad795bc5b0dfa9777c0f6352efaf> rdfs:seeAlso "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#PeriodofTime.enddate";
   shacl:description "The end of the period."@en;
   shacl:name "end date"@en;
+  shacl:node <https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#TemporalLiteralDatatypeShape>;
   shacl:nodeKind shacl:Literal;
   shacl:path dcat:endDate .
 

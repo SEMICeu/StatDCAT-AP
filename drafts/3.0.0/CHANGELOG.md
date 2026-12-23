@@ -37,3 +37,7 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 - Added a recommendation to use one Dataset description for both StatDCAT-AP and DCAT-AP HVD metadata when a statistical dataset qualifies as a High-Value Dataset [#22](https://github.com/SEMICeu/StatDCAT-AP/issues/22)
 - Updated the usage note for Dataset `quality annotation` (dqv:hasQualityAnnotation) to distinguish specific quality statements, certificates and feedback from full reference metadata or quality reports [#32](https://github.com/SEMICeu/StatDCAT-AP/issues/32).
 - Fixed the generated JSON-LD context by removing the xsd: prefix from the display labels for decimal, duration, hexBinary, integer and nonNegativeInteger. [#506](https://github.com/SEMICeu/DCAT-AP/issues/506)
+
+## **SHACL changes**
+- Removed `rdfs:Resource` class checks for Data Service endpoint URLs and Distribution access and download URLs.
+- Added datatype checks for temporal literal properties: `xsd:gYear`, `xsd:gYearMonth`, `xsd:date`, or `xsd:dateTime`.
