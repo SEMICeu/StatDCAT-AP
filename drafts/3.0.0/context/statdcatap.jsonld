@@ -298,8 +298,8 @@
           "@container": "@set",
           "@id": "http://purl.org/dc/terms/title"
         },
-        "validity": {
-          "@id": "http://purl.org/dc/terms/valid",
+        "validityPeriod": {
+          "@id": "http://data.europa.eu/s1n/validityPeriod",
           "@type": "@id"
         },
         "version": {
@@ -697,7 +697,7 @@
           "@id": "http://purl.org/dc/terms/title"
         },
         "type": {
-          "@id": "http://purl.org/dc/terms/rights",
+          "@id": "http://purl.org/dc/terms/type",
           "@type": "@id"
         }
       },

@@ -139,18 +139,6 @@
           "sh:path": "http://www.w3.org/ns/dcat#version"
         },
         {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/3333ccdad6cd9a5d3473a8485594b5a6c2a1f823",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.validity",
-          "sh:class": "http://purl.org/dc/terms/PeriodOfTime",
-          "sh:description": {
-            "en": "Range of validity of a Dataflow."
-          },
-          "sh:name": {
-            "en": "validity"
-          },
-          "sh:path": "http://purl.org/dc/terms/valid"
-        },
-        {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/531cd7ec5123506ee59bced26bfc6edc8e1589a5",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.category",
           "sh:class": "http://www.w3.org/2004/02/skos/core#Concept",
@@ -211,6 +199,18 @@
           "sh:path": "http://purl.org/dc/terms/description"
         },
         {
+          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/77624c6165c7831ff00bd33e017e6d0b364809b3",
+          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.validityperiod",
+          "sh:class": "http://purl.org/dc/terms/PeriodOfTime",
+          "sh:description": {
+            "en": "Range of validity of a Dataflow."
+          },
+          "sh:name": {
+            "en": "validity period"
+          },
+          "sh:path": "http://data.europa.eu/s1n/validityPeriod"
+        },
+        {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/7b94c69361e00163d16d78016cd994668c7fccda",
           "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.dataset",
           "sh:class": "http://www.w3.org/ns/dcat#Dataset",
@@ -221,6 +221,18 @@
             "en": "dataset"
           },
           "sh:path": "http://www.w3.org/ns/dcat#dataset"
+        },
+        {
+          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/88c2d105acc4e11c2a394a9e5f60d2851e4c2120",
+          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.validityperiod",
+          "sh:description": {
+            "en": "Range of validity of a Dataflow."
+          },
+          "sh:maxCount": "1",
+          "sh:name": {
+            "en": "validity period"
+          },
+          "sh:path": "http://data.europa.eu/s1n/validityPeriod"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/8f61614144aa7bca188b24f5976593dc08aad0e6",
@@ -257,6 +269,18 @@
           },
           "sh:nodeKind": "sh:BlankNodeOrIRI",
           "sh:path": "http://xmlns.com/foaf/0.1/page"
+        },
+        {
+          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/9a25fdcb658ee5538e60cabc0f37de7f8557f7f3",
+          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.validityperiod",
+          "sh:description": {
+            "en": "Range of validity of a Dataflow."
+          },
+          "sh:name": {
+            "en": "validity period"
+          },
+          "sh:nodeKind": "sh:BlankNodeOrIRI",
+          "sh:path": "http://data.europa.eu/s1n/validityPeriod"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/9b44a563453dc6dbd39a0a0727fca8928bbb2e8f",
@@ -353,30 +377,6 @@
           },
           "sh:nodeKind": "sh:Literal",
           "sh:path": "http://purl.org/dc/terms/title"
-        },
-        {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/d64ea446a6e10609aac435de849407ecf53c62cf",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.validity",
-          "sh:description": {
-            "en": "Range of validity of a Dataflow."
-          },
-          "sh:maxCount": "1",
-          "sh:name": {
-            "en": "validity"
-          },
-          "sh:path": "http://purl.org/dc/terms/valid"
-        },
-        {
-          "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/eb5997fb794c965f549e1780005f816e36fa9897",
-          "rdfs:seeAlso": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#Dataflow.validity",
-          "sh:description": {
-            "en": "Range of validity of a Dataflow."
-          },
-          "sh:name": {
-            "en": "validity"
-          },
-          "sh:nodeKind": "sh:BlankNodeOrIRI",
-          "sh:path": "http://purl.org/dc/terms/valid"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#statdcatap:DataflowShape/f1249f171bcbfa12f01658d50155b64beb61e40f",
@@ -3894,7 +3894,7 @@
           "sh:name": {
             "en": "type"
           },
-          "sh:path": "http://purl.org/dc/terms/rights"
+          "sh:path": "http://purl.org/dc/terms/type"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/23d4c038584493decec780192681ef61694bff7c",
@@ -3978,7 +3978,7 @@
           "sh:name": {
             "en": "type"
           },
-          "sh:path": "http://purl.org/dc/terms/rights"
+          "sh:path": "http://purl.org/dc/terms/type"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/36b68d0f06c0eacbbddd0d2891379c6d005dc861",
@@ -4074,7 +4074,7 @@
             "en": "type"
           },
           "sh:nodeKind": "sh:BlankNodeOrIRI",
-          "sh:path": "http://purl.org/dc/terms/rights"
+          "sh:path": "http://purl.org/dc/terms/type"
         },
         {
           "@id": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0#dcat:DistributionShape/59cbd395c4b9167c030b3fd61001eeeee5034346",

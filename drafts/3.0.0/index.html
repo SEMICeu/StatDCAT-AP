@@ -4367,7 +4367,7 @@ For instance the data service adheres to the OGC WFS API standard, while the ass
                             , <a href="#Dataflow.identifier">identifier</a>
                             , <a href="#Dataflow.publisher">publisher</a>
                             , <a href="#Dataflow.title">title</a>
-                            , <a href="#Dataflow.validity">validity</a>
+                            , <a href="#Dataflow.validityperiod">validity period</a>
                             , <a href="#Dataflow.version">version</a>
                             .
                     </dd>
@@ -4839,23 +4839,23 @@ For instance the data service adheres to the OGC WFS API standard, while the ass
                                 </td>
                             </tr>
                         
-                            <tr id="Dataflow.validity"
+                            <tr id="Dataflow.validityperiod"
                                 typeof="rdf:Property"
-                                resource="http://purl.org/dc/terms/valid"
+                                resource="http://data.europa.eu/s1n/validityPeriod"
                                 class="class mandatory">
 <!--
                                 <td>
-				    <a href="https://github.com/SEMICeu/StatDCAT-AP/issues/new?title=Issue%20for%20validity%20in%20Dataflow&body=Explain%20your%20issue%20for%20https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0%23Dataflow.validity" target="_blank" rel="noopener noreferrer" >
+				    <a href="https://github.com/SEMICeu/StatDCAT-AP/issues/new?title=Issue%20for%20validity period%20in%20Dataflow&body=Explain%20your%20issue%20for%20https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0%23Dataflow.validityperiod" target="_blank" rel="noopener noreferrer" >
                                         <img src="html/callout.png" loading="lazy" alt="[o]" width="100" height="100"/>
                                     </a>
                                 </td>
 --->
                                 <td>
-                                        <a href="http://purl.org/dc/terms/valid"
+                                        <a href="http://data.europa.eu/s1n/validityPeriod"
                                            data-toggle="tooltip"
-                                           data-content="http://purl.org/dc/terms/valid"
+                                           data-content="http://data.europa.eu/s1n/validityPeriod"
                                            data-placement="right">
-                                        validity</a>
+                                        validity period</a>
                                 </td>
                                 <td>
                                     
@@ -9878,7 +9878,7 @@ This is not equal to the release date of the oldest dataset in the collection of
                         
                             <tr id="Distribution.type"
                                 typeof="rdf:Property"
-                                resource="http://purl.org/dc/terms/rights"
+                                resource="http://purl.org/dc/terms/type"
                                 class="class mandatory">
 <!--
                                 <td>
@@ -9888,9 +9888,9 @@ This is not equal to the release date of the oldest dataset in the collection of
                                 </td>
 --->
                                 <td>
-                                        <a href="http://purl.org/dc/terms/rights"
+                                        <a href="http://purl.org/dc/terms/type"
                                            data-toggle="tooltip"
-                                           data-content="http://purl.org/dc/terms/rights"
+                                           data-content="http://purl.org/dc/terms/type"
                                            data-placement="right">
                                         type</a>
                                 </td>
@@ -13310,7 +13310,6 @@ How multilingual information is handled in systems, for example in indexing and 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
-@prefix statdcat: &lt;http://data.europa.eu/r5r/statdcat-ap/&gt; .
 
 &lt;http://data.europa.eu/88u/datasetseries/fsi_emp_a&gt;
     a dcat:DatasetSeries ;
@@ -13350,7 +13349,6 @@ How multilingual information is handled in systems, for example in indexing and 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
-@prefix statdcat: &lt;http://data.europa.eu/r5r/statdcat-ap/&gt; .
 
 &lt;http://data.europa.eu/88u/datasetseries/lfsi_emp_h&gt;
     a dcat:DatasetSeries ;
@@ -13361,6 +13359,9 @@ How multilingual information is handled in systems, for example in indexing and 
             <p>New series — EU-LFS historical employment data covering from 2021 onwards:</p>
 
 <pre class="turtle">
+@prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
+
 &lt;http://data.europa.eu/88u/datasetseries/lfsi_emp&gt;
     a dcat:DatasetSeries ;
     dct:title "Employment and activity - LFS adjusted series"@en ;
@@ -13387,12 +13388,11 @@ How multilingual information is handled in systems, for example in indexing and 
                     This pattern is appropriate when each child series has its own coherent structure and release schedule.
                 </p>
 
-                <p>Nested Serie - Level 1 (object of dcat:seriesMember = dcat:DatasetSeries):</p>
+                <p>Nested Series - Level 1 (object of dcat:seriesMember = dcat:DatasetSeries):</p>
 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
-@prefix statdcat: &lt;http://data.europa.eu/r5r/statdcat-ap/&gt; .
 
 &lt;http://data.europa.eu/88u/datasetseries/eq_demo&gt;
     a dcat:DatasetSeries ;
@@ -13402,9 +13402,12 @@ How multilingual information is handled in systems, for example in indexing and 
         &lt;http://data.europa.eu/88u/datasetseries/eq_pop1&gt;,
         &lt;http://data.europa.eu/88u/datasetseries/eq_pop2&gt;.
 </pre>
-                <p>Nested Serie - Level 2 (object of dcat:seriesMember = dcat:Dataset):</p>
+                <p>Nested Series - Level 2 (object of dcat:seriesMember = dcat:Dataset):</p>
 
 <pre class="turtle" >
+@prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
+
 &lt;http://data.europa.eu/88u/datasetseries/eq_pop1&gt;
     a dcat:DatasetSeries ;
     dct:title "Population by age and sex"@en ;
@@ -13445,7 +13448,7 @@ How multilingual information is handled in systems, for example in indexing and 
 
 &lt;http://data.europa.eu/88u/dataset/demo_poppcctz&gt;
     a dcat:Dataset ;
-    dct:title "Proportion of population by age group, sex and citizenship (demo_poppcctz)"@en .
+    dct:title "Proportion of population by age group, sex and citizenship (demo_poppcctz)"@en ;
     dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/eq_pop2&gt; .
 
 &lt;http://data.europa.eu/88u/dataset/demo_popmdctz&gt;
@@ -13469,7 +13472,6 @@ How multilingual information is handled in systems, for example in indexing and 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
-@prefix statdcat: &lt;http://data.europa.eu/r5r/statdcat-ap/&gt; .
 
 &lt;http://data.europa.eu/88u/datasetseries/eq_pop1&gt;
     a dcat:DatasetSeries ;
@@ -13566,7 +13568,7 @@ How multilingual information is handled in systems, for example in indexing and 
             <dt>Definition</dt>
             <dd>A schema is a definition of a tabular format that may be common to multiple tables.</dd>
             <dt>Reference in CSVW</dt>
-            <dd><a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#schemas">csvw:TableSchema</a></dd>
+            <dd><a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#schemas">csvw:Schema</a></dd>
         </dl>
 
         <table class="data-table simple">
@@ -13581,7 +13583,7 @@ How multilingual information is handled in systems, for example in indexing and 
         </thead>
         <tbody>
             <tr>
-                <td><a href="http://www.w3.org/ns/csvw#columns">columns</a></td>
+                <td><a href="http://www.w3.org/ns/csvw#column">columns</a></td>
                 <td>Columns</td>
                 <td>1..*</td>
                 <td>A column node defines metadata for one statistical variable (column) in the CSV file.</td>
@@ -13597,14 +13599,13 @@ How multilingual information is handled in systems, for example in indexing and 
         "https://www.w3.org/ns/csvw.jsonld",
         {
         "@language": "en",
-        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
-        "dct": "http://purl.org/dc/terms/"
+        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
         }
     ],
     "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
     "@type": "Table",
     "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV",
-    "dct:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
+    "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
     "dcat:keyword": ["artificial intelligence", "enterprises", "ICT"],
     "tableSchema": {
         "columns": [
@@ -13655,7 +13656,7 @@ How multilingual information is handled in systems, for example in indexing and 
                 <td>The technical name (part of an URI) of the statistical variable.</td>
             </tr>
             <tr>
-                <td><a href="http://www.w3.org/ns/csvw#titles">title</a></td>
+                <td><a href="http://www.w3.org/ns/csvw#title">title</a></td>
                 <td>1..*</td>
                 <td>A human-readable label for the statistical variable.</td>
                 <td>Provides a descriptive, language-tagged label for the column.
@@ -13690,7 +13691,7 @@ How multilingual information is handled in systems, for example in indexing and 
         </p>
 
         <p>
-            StatDCAT-AP addresses this gap by allowing the statistical roles of columns to be declared explicitly, using the properties <code>statdcatap:dimension</code>, <code>statdcatap:statUnitMeasure</code>, and <code>statdcatap:attribute</code>.
+            StatDCAT-AP addresses this gap by allowing the statistical roles of columns to be declared explicitly, using the properties <code>statdcatap:dimension</code>, <code>statdcatap:measure</code>, and <code>statdcatap:attribute</code>.
         </p>
 
         <p>Complete example:</p>
@@ -13700,14 +13701,13 @@ How multilingual information is handled in systems, for example in indexing and 
         "https://www.w3.org/ns/csvw.jsonld",
         {
         "@language": "en",
-        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
-        "dct": "http://purl.org/dc/terms/"
+        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
         }
     ],
   "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
   "@type": "Table",
   "url": {"@id": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV"},
-  "dct:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
+  "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
   "dcat:keyword": [ "artificial intelligence", "enterprises", "ICT" ],
   "http://data.europa.eu/s1n/dimension": [
     { "@id": "#col-freq" },
@@ -13732,7 +13732,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "freq",
             "titles": "Frequency",
-            "dct:description": "Frequency of data collection. A = Annual.",
+            "dcterms:description": "Frequency of data collection. A = Annual.",
             "datatype": "string"
         },
         {
@@ -13740,7 +13740,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "size_emp",
             "titles": "Enterprise size class",
-            "dct:description": "Size of enterprise by number of employees. GE10 = 10 or more employees.",
+            "dcterms:description": "Size of enterprise by number of employees. GE10 = 10 or more employees.",
             "datatype": "string"
         },
         {
@@ -13748,7 +13748,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "nace_r2",
             "titles": "Economic activity (NACE Rev. 2)",
-            "dct:description": "Economic sector of the enterprise per NACE Rev. 2 classification.",
+            "dcterms:description": "Economic sector of the enterprise per NACE Rev. 2 classification.",
             "datatype": "string",
             "propertyUrl": "http://data.europa.eu/ux2/nace2"
         },
@@ -13757,7 +13757,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "indic_is",
             "titles": "ICT indicator",
-            "dct:description": "Specific ICT/AI statistical indicator being measured.",
+            "dcterms:description": "Specific ICT/AI statistical indicator being measured.",
             "datatype": "string"
         },
         {
@@ -13765,7 +13765,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "unit",
             "titles": "Unit of measure",
-            "dct:description": "Unit expressing the measurement scale. PC_ENT = percentage of enterprises.",
+            "dcterms:description": "Unit expressing the measurement scale. PC_ENT = percentage of enterprises.",
             "datatype": "string"
         },
         {
@@ -13773,7 +13773,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "geo",
             "titles": "Geographical area",
-            "dct:description": "Country or geographic aggregate. ISO 3166-1 alpha-2 and Eurostat aggregate codes.",
+            "dcterms:description": "Country or geographic aggregate. ISO 3166-1 alpha-2 and Eurostat aggregate codes.",
             "datatype": "string"
         },
         {
@@ -13781,7 +13781,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "TIME_PERIOD",
             "titles": "Reference period",
-            "dct:description": "Reference year of the observation. Four-digit year.",
+            "dcterms:description": "Reference year of the observation. Four-digit year.",
             "datatype": "gYear"
         },
         {
@@ -13789,7 +13789,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "OBS_VALUE",
             "titles": "Observation value",
-            "dct:description": "Percentage of enterprises satisfying the indicator criterion.",
+            "dcterms:description": "Percentage of enterprises satisfying the indicator criterion.",
             "datatype": "decimal"
         },
         {
@@ -13797,7 +13797,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "OBS_FLAG",
             "titles": "Observation flag",
-            "dct:description": "Flag qualifying the observation: b=break in series, e=estimated, p=provisional, u=unreliable.",
+            "dcterms:description": "Flag qualifying the observation: b=break in series, e=estimated, p=provisional, u=unreliable.",
             "datatype": "string"
         },
         {
@@ -13805,7 +13805,7 @@ How multilingual information is handled in systems, for example in indexing and 
             "@type": "Column",
             "name": "CONF_STATUS",
             "titles": "Confidentiality status",
-            "dct:description": "Confidentiality restriction on the observation. Empty = not confidential.",
+            "dcterms:description": "Confidentiality restriction on the observation. Empty = not confidential.",
             "datatype": "string"
         }
     ]
@@ -14163,7 +14163,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
     dct:description "ISOC_EB_AIN2"@en ;
     dct:identifier "ESTAT:ISOC_EB_AIN2" ;
     dcat:version "1.0" ;    
-    dct:valid [ a dct:PeriodOfTime ;
+    statdcatap:validityPeriod [ a dct:PeriodOfTime ;
         dcat:startDate "2026-01-01"^^xsd:date ;
         dcat:endDate "2026-06-01"^^xsd:date
     ] ;
@@ -14958,12 +14958,12 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     &lt;str:ProvisionAgreement id="ESTAT-NEISCO" urn="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
         &lt;com:Annotations&gt;
             &lt;com:Annotation&gt;
-                &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#:license&lt;/com:AnnotationTitle&gt;
+                &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#license&lt;/com:AnnotationTitle&gt;
                 &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
                 &lt;com:AnnotationText&gt;Free to use provided Eurostat is acknowledged as the source&lt;/com:AnnotationText&gt;
             &lt;/com:Annotation&gt;
             &lt;com:Annotation&gt;
-                &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#:accessURL&lt;/com:AnnotationTitle&gt;
+                &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#accessURL&lt;/com:AnnotationTitle&gt;
                 &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
                 &lt;com:AnnotationURL&gt;http://www.ec.europa.eu/eurostat/SDMX/diss-web/rest/&lt;/com:AnnotationURL&gt;
             &lt;/com:Annotation&gt;
@@ -16211,14 +16211,6 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 						
 					
 						
-							<tr>
-								<td><a href="#Dataflow">Dataflow</a></td>
-								<td><div class="shorten">http://data.europa.eu/s1n/Dataflow</div></td>
-								<td>Mandatory</td>
-								<td><a href="#Dataflow.identifier">identifier </a></td>
-								<td><div class="shorten">http://purl.org/dc/terms/identifier</div></td>
-							</tr>
-						
 					
 						
 							<tr>
@@ -16242,14 +16234,6 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 					
 						
 					
-						
-							<tr>
-								<td><a href="#Dataflow">Dataflow</a></td>
-								<td><div class="shorten">http://data.europa.eu/s1n/Dataflow</div></td>
-								<td>Mandatory</td>
-								<td><a href="#Dataflow.version">version </a></td>
-								<td><div class="shorten">http://www.w3.org/ns/dcat#version</div></td>
-							</tr>
 						
 					
 					
@@ -16309,6 +16293,14 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 						
 					
 						
+							<tr>
+								<td><a href="#Dataflow">Dataflow</a></td>
+								<td><div class="shorten">http://data.europa.eu/s1n/Dataflow</div></td>
+								<td>Optional</td>
+								<td><a href="#Dataflow.identifier">identifier </a></td>
+								<td><div class="shorten">http://purl.org/dc/terms/identifier</div></td>
+							</tr>
+						
 					
 						
 					
@@ -16319,11 +16311,19 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 								<td><a href="#Dataflow">Dataflow</a></td>
 								<td><div class="shorten">http://data.europa.eu/s1n/Dataflow</div></td>
 								<td>Optional</td>
-								<td><a href="#Dataflow.validity">validity </a></td>
-								<td><div class="shorten">http://purl.org/dc/terms/valid</div></td>
+								<td><a href="#Dataflow.validityperiod">validity period </a></td>
+								<td><div class="shorten">http://data.europa.eu/s1n/validityPeriod</div></td>
 							</tr>
 						
 					
+						
+							<tr>
+								<td><a href="#Dataflow">Dataflow</a></td>
+								<td><div class="shorten">http://data.europa.eu/s1n/Dataflow</div></td>
+								<td>Optional</td>
+								<td><a href="#Dataflow.version">version </a></td>
+								<td><div class="shorten">http://www.w3.org/ns/dcat#version</div></td>
+							</tr>
 						
 					
 				
@@ -17544,7 +17544,7 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 								<td><div class="shorten">http://www.w3.org/ns/dcat#Distribution</div></td>
 								<td>Optional</td>
 								<td><a href="#Distribution.type">type </a></td>
-								<td><div class="shorten">http://purl.org/dc/terms/rights</div></td>
+								<td><div class="shorten">http://purl.org/dc/terms/type</div></td>
 							</tr>
 						
 					
@@ -17942,7 +17942,7 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
    
   <h3>Deprecated properties and classes</h3>
 <p>
-    The following URIs used in StatDCAT-AP release 1.0.1 for properties have been deprecated in DCAT 3 [[vocab-dcat-3]] in favor for the URIs within the DCAT namespace.
+    The following URIs used in StatDCAT-AP release 1.0.1 for properties have been deprecated in DCAT-AP 3.0 [[vocab-dcat-3]] in favor for the URIs within the DCAT namespace.
 </p>
 <ul>
     <li><code>dct:hasVersion</code> is replaced by <code>dcat:hasVersion</code>.</li>
