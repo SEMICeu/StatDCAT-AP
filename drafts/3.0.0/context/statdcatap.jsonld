@@ -14,7 +14,6 @@
       },
       "@id": "http://xmlns.com/foaf/0.1/Agent"
     },
-    "Annotation": "http://www.w3.org/ns/oa#Annotation",
     "AttributeProperty": "http://purl.org/linked-data/cube#AttributeProperty",
     "Attribution": "http://www.w3.org/ns/prov#Attribution",
     "Catalogue": {
@@ -776,6 +775,7 @@
     },
     "Policy": "http://www.w3.org/ns/odrl/2/Policy",
     "ProvenanceStatement": "http://purl.org/dc/terms/ProvenanceStatement",
+    "QualityAnnotation": "http://www.w3.org/ns/dqv#QualityAnnotation",
     "Relationship": {
       "@context": {
         "hadRole": {

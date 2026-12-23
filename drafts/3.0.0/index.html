@@ -512,8 +512,10 @@ The following webinars have been held for the creation of this release
 
     <h3>Conformance Statement</h3>
 
-    In order for applications to conform to StatDCAT-AP, it MUST conform to DCAT-AP. 
-    In addition, the application must conform to the mentioned constraints and usage guidelines following similar conformance statements as specified in DCAT-AP.
+    An application conforming to StatDCAT-AP MUST also conform to DCAT-AP.
+    In addition, it MUST satisfy the applicable conformance requirements
+    specified in this section and the normative constraints defined
+    in this application profile.
 
     <h4>Provider requirements</h4>
     <p>
@@ -930,7 +932,6 @@ This specification distinguishes between main entities, i.e. classes in the core
                             <br />
                             |
 			      <a href="#Agent">Agent</a> |
-			      <a href="#Annotation">Annotation</a> |
 			      <a href="#Attributeproperty">Attribute property</a> |
 			      <a href="#Catalogue">Catalogue</a> |
 			      <a href="#CatalogueRecord">Catalogue Record</a> |
@@ -970,6 +971,7 @@ This specification distinguishes between main entities, i.e. classes in the core
 			      <a href="#PeriodofTime">Period of Time</a> |
 			      <a href="#Policy">Policy</a> |
 			      <a href="#ProvenanceStatement">Provenance Statement</a> |
+			      <a href="#QualityAnnotation">Quality Annotation</a> |
 			      <a href="#Resource">Resource</a> |
 			      <a href="#Rightsstatement">Rights statement</a> |
 			      <a href="#Role">Role</a> |
@@ -1223,62 +1225,6 @@ Therefore it may vary over time when new versions of DCAT-AP are created.
                     </tbody>
                 </table>
             </div>
-        
-
-                   
-
-	  
-
-
-    </div>
-</section>
-
-
-
-
-
-   
-        <section>
-            <h3 id="Annotation">
-                <a href="http://www.w3.org/ns/oa#Annotation"
-                   data-toggle="tooltip"
-                   data-content="http://www.w3.org/ns/oa#Annotation"
-                   data-placement="right">Annotation</a>
-
-            </h3>
-	        <!-- XXX an image in the h3 will break the rendering of the Table Of Contents of Respec -->
-		<!-- outcomment github feedback possibility
-                <a href="https://github.com/SEMICeu/StatDCAT-AP/issues/new?title=Issue%20for%20Annotation&body=Explain%20your%20issue"}}>
-                   <img src="html/callout.png" loading="lazy" alt="(create issue)" width="20" height="20"/>
-		</a>
-		-->
-            <dl>
-                <dt>
-                    Definition
-                </dt>
-                <dd>
-                    The class for Web Annotations.
-                </dd>
-                
-		<dt>
-		   Reference in DCAT-AP
-		</dt>
-		    <dd>
-		    <a href="https://www.w3.org/TR/annotation-vocab/#annotation">Link</a>
-		    </dd>
-		
-                
-                
-                    <dt>
-                        Properties
-                    </dt>
-                    
-                    <dd>
-                        This specification does not impose any additional requirements to properties for this entity.
-                    </dd>
-                
-            </dl>
-        </div>
         
 
                    
@@ -2916,10 +2862,10 @@ Therefore it may vary over time when new versions of DCAT-AP are created.
                                     1
                                 </td>
                                 <td property="rdfs:comment">
-                                    A link to the Dataset, Data service or Catalog described in the record.
+                                    The Catalogued Resource described by the Catalogue Record.
                                 </td>
                                 <td property="skos:scopeNote">
-                                    A catalogue record will refer to one entity in a catalogue. This can be either a Dataset or a Data Service. To ensure an unambigous reading of the cardinality the range is set to Catalogued Resource. However it is not the intent with this range to require the explicit use of the class Catalogued Record. As abstract class, an subclass should be used.
+                                    A Catalogue Record describes exactly one Catalogued Resource. The resource should be described using an appropriate concrete subclass of Catalogued Resource, such as Dataset, Dataset Series, Data Service, Catalogue or Dataflow.
                                 </td>
 				<!--
                                 <td>
@@ -2934,8 +2880,8 @@ Therefore it may vary over time when new versions of DCAT-AP are created.
                                 <td>
                                     
 				       
-				        <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1/#CatalogueRecord.primarytopic">A</a>
-                                       
+				        <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1/#CatalogueRecord.primarytopic">E</a>
+				       
                                     
                                 </td>
                             </tr>
@@ -6610,7 +6556,7 @@ For this usage, consult the guidelines in section [[[#UsageGuidelines]]].
                                 <td>
                                     
                                         
-                                            <a href="#Annotation" data-placement="right">Annotation</a>
+                                            <a href="#QualityAnnotation" data-placement="right">Quality Annotation</a>
                                         
                                     
                                 </td>
@@ -10512,6 +10458,8 @@ This is not equal to the release date of the oldest dataset in the collection of
 
 
 
+
+
    
         <section>
             <h3 id="Relationship">
@@ -10790,8 +10738,6 @@ They are included in the application profile because they form the range of prop
 
     </div>
 </section>
-
-
 
 
 
@@ -12470,6 +12416,62 @@ In this data specification the use is restricted to instances of this class that
 
 
 
+   
+        <section>
+            <h3 id="QualityAnnotation">
+                <a href="http://www.w3.org/ns/dqv#QualityAnnotation"
+                   data-toggle="tooltip"
+                   data-content="http://www.w3.org/ns/dqv#QualityAnnotation"
+                   data-placement="right">Quality Annotation</a>
+
+            </h3>
+	        <!-- XXX an image in the h3 will break the rendering of the Table Of Contents of Respec -->
+		<!-- outcomment github feedback possibility
+                <a href="https://github.com/SEMICeu/StatDCAT-AP/issues/new?title=Issue%20for%20QualityAnnotation&body=Explain%20your%20issue"}}>
+                   <img src="html/callout.png" loading="lazy" alt="(create issue)" width="20" height="20"/>
+		</a>
+		-->
+            <dl>
+                <dt>
+                    Definition
+                </dt>
+                <dd>
+                    Represents quality annotations, including ratings, quality certificates or feedback that can be associated to datasets or distributions.
+                </dd>
+                
+		<dt>
+		   Reference in DCAT-AP
+		</dt>
+		    <dd>
+		    <a href="https://www.w3.org/TR/vocab-dqv/#dqv:QualityAnnotation">Link</a>
+		    </dd>
+		
+                
+                
+                    <dt>
+                        Properties
+                    </dt>
+                    
+                    <dd>
+                        This specification does not impose any additional requirements to properties for this entity.
+                    </dd>
+                
+            </dl>
+        </div>
+        
+
+                   
+
+	  
+
+
+    </div>
+</section>
+
+
+
+
+
 
 
    
@@ -13002,7 +13004,7 @@ In this data specification the use is restricted to instances of this class that
 -->
 
  
-  <section id="controlled-vocs" class="informative">
+  <section id="controlled-vocs">
   <h2>Controlled Vocabularies</h2>
 
 <h3>Requirements for controlled vocabularies</h3>
@@ -13134,7 +13136,7 @@ In addition to the proposed common controlled vocabularies, implementers are enc
     A possible source for such additional properties is the Roles Named Authority List maintained by the Publications Office of the EU.
     Other domain-specific sources for additional properties are the <a href="https://knowledge-base.inspire.ec.europa.eu/index_en">INSPIRE</a> Responsible Party roles ,<a href="https://www.loc.gov/marc/relators/relaterm.html">the Library of Congress’ MARC relators</a> and <a href="https://support.datacite.org/docs/datacite-metadata-schema-v44-recommended-and-optional-properties#:~:text=Foo%20Data%20Center-,7.a%20contributorType,-Occurrence%3A%201">DataCite’s contributor types</a>.
     To enable the use of such properties, they must be defined as RDF properties with URIs in a well-managed namespace. 
-    <a href="https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/#agent-roles">GeoDCAT-AP has introduced a number of specific <a href="https://semiceu.github.io/GeoDCAT-AP/930/releases/3.0.0/#properties">properties</a>.
+    <a href="https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/#agent-roles">GeoDCAT-AP</a> has introduced a number of specific <a href="https://semiceu.github.io/GeoDCAT-AP/930/releases/3.0.0/#properties">properties</a>.
   </p>
   <p>
     A second approach is based on the use of W3C’s PROV ontology [[prov-o]]  which provides a powerful mechanism to express a set of classes, properties, and restrictions that can be used to represent and interchange provenance information generated in different systems and under different contexts. In the context of work on GeoDCAT-AP, a PROV-conformant solution for expressing agent roles was agreed. This solution uses <code>prov:qualifiedAttribution</code> in combination with a <code>dct:type</code> assertion pointing to the code list for Responsible Party Role in the <a href="https://knowledge-base.inspire.ec.europa.eu/index_en">INSPIRE</a> registry. To enable the use of such types, they must be defined with URIs in a well-managed namespace. 
@@ -13177,9 +13179,7 @@ A language tag will look like: <code>en-t-es-t0-abcd</code>, which conveys the i
 </p><p>
 For named entities, the language tag is optional and should only be provided if the parallel version of the name is strictly associated with a particular language. For example, the name ‘European Union’ has parallel versions in all official languages of the union, while a name like ‘W3C’ is not associated with a particular language and has no parallel versions.
 </p><p>
-For linking to different language versions of associated web pages (e.g. landing pages) or documentation, a content negotiation  mechanism may be used whereby different content is served based on the Accept-Languages indicated by the browser. Using such a mechanism, the link to the page or document can resolve to different language versions of the page or document.
-</p><p>
-All the occurrences of the property <code>dct:language</code>, which can be repeated if the metadata is provided in multiple languages, MUST have a URI [[rfc3986]] as their object, not a literal string from the [[ISO-639]] code list.
+For linking to different language versions of associated web pages (e.g. landing pages) or documentation, a content negotiation  mechanism may be used whereby different content is served based on the <code>Accept-Language</code> indicated by the browser. Using such a mechanism, the link to the page or document can resolve to different language versions of the page or document.
 </p><p>
 How multilingual information is handled in systems, for example in indexing and user interfaces, is outside of the scope of this application profile.
 </p>
@@ -13354,7 +13354,10 @@ How multilingual information is handled in systems, for example in indexing and 
             </ul>
 
             <p>
-                When a new series succeeds a previous one, the relationship shall be documented using <code>dct:isReplacedBy</code> on the old series and <code>dct:replaces</code> on the new one.
+                When a new series succeeds a previous one, it is recommended
+                to document the relationship using <code>dct:replaces</code>
+                on the new series. The inverse relationship may additionally
+                be expressed using <code>dct:isReplacedBy</code> on the old series.
             </p>
             
             <p>Old series — EU-LFS historical employment data covering 1989-2020:</p>
@@ -13911,7 +13914,7 @@ Implementing the StatDCAT-AP data specification in a data exchange between two s
 <h3>JSON-LD context file</h3>
 
 One common technical question is the format in which the data is being exchanged. 
-For StatDCAT-AP conformance, it is not mandatory that this happens in a RDF serialisation, but the exchanged format SHOULD be unambiguously be transformable into RDF.
+For StatDCAT-AP conformance, it is not mandatory that this happens in a RDF serialisation, but the exchanged format SHOULD be unambiguously transformable into RDF.
 For the format JSON, a popular format to exchange data between systems, StatDCAT-AP provides a <a href="./context/statdcatap.jsonld">JSON-LD context file</a>. 
 JSON-LD is a W3C Recommendation [[[json-ld11]]] that provided a standard approach to interpret JSON structures as RDF.
 The provided JSON-LD context file can be used by implementers to base their data exchange upon, and so create a StatDCAT-AP conformant data exchange.
@@ -14223,7 +14226,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
         </p>
         <p>
             The property <code>adms:status</code> is used with the <a href="http://publications.europa.eu/resource/authority/dataset-status">EU Vocabularies Dataset Status codelist</a> and can be applied to a Dataset and a Dataset Series.
-            The recommended approach is to set the status to <code>DISCONTINUED</code>.
+            The recommended approach is to set the status to <code>DISCONT</code> (discontinued).
         </p>
 <pre class="turtle">
 @prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
@@ -14623,7 +14626,7 @@ The shape is downloadable <a href="./shacl/statdcatap-SHACL.ttl">here</a>.
 	</p>
 	<p>
     <br/><strong>Property and Attribute Property</strong> 
-    <br/>The URL must resolve to a qb:dimension or qb:attribute.</p>
+    <br/>The URL must identify an instance of <code>qb:DimensionProperty</code> or <code>qb:AttributeProperty</code>, respectively.</p>
    <p>
 	<br/><strong>Quality Annotation</strong> 
     <br/>If required as SDMx structural metadata this will be an Annotation in the Dataflow
@@ -14798,7 +14801,8 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;/com:Annotation&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#theme&lt;/com:AnnotationTitle&gt;
-            &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;     &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&lt;/com:AnnotationURL&gt;
+            &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+            &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&lt;/com:AnnotationURL&gt;
         &lt;/com:Annotation&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt;statdcatap:numSeries&lt;/com:AnnotationTitle&gt;
@@ -15421,17 +15425,6 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 					
 						
 					
-				
-			</tr>
-		
-				
-					<tr>
-						<td><a href="#Annotation">Annotation</a></td>
-						<td><div class="shorten">http://www.w3.org/ns/oa#Annotation</div></td>
-						<td></td>
-						<td></td>
-						<td></td>
-					</tr>
 				
 			</tr>
 		
@@ -17862,6 +17855,17 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 					<tr>
 						<td><a href="#ProvenanceStatement">Provenance Statement</a></td>
 						<td><div class="shorten">http://purl.org/dc/terms/ProvenanceStatement</div></td>
+						<td></td>
+						<td></td>
+						<td></td>
+					</tr>
+				
+			</tr>
+		
+				
+					<tr>
+						<td><a href="#QualityAnnotation">Quality Annotation</a></td>
+						<td><div class="shorten">http://www.w3.org/ns/dqv#QualityAnnotation</div></td>
 						<td></td>
 						<td></td>
 						<td></td>
